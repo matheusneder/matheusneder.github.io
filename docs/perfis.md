@@ -22,6 +22,7 @@ Registro dos perfis mantidos em nome de Matheus Neder fora deste site: o que cad
 | MyGreenhouse | https://my.greenhouse.io/profile | Inglês | 2026-11-26 |
 | Glassdoor | https://www.glassdoor.com.br/member/profile | Português | 2026-11-26 |
 | Indeed | https://profile.indeed.com/ | Português | 2026-11-26 |
+| SoundCloud | (endereço a registrar) | Inglês | 2026-11-28 |
 
 Glassdoor e Indeed são da mesma empresa e compartilham o perfil: o que é editado em um aparece no outro (veja [Glassdoor e Indeed](#glassdoor-e-indeed)).
 
@@ -133,6 +134,21 @@ O Indeed mostra "3 informações incompletas" no currículo: são o telefone e a
 - Dois cargos estão traduzidos aqui e não no LinkedIn em português: "Pesquisador de Iniciação Científica" (LinkedIn: "Undergraduate Research Assistant") e "Administrador de Sistemas" (LinkedIn: "Sysadmin").
 - "Students to Business Program" (curso) não foi cadastrado.
 
+## SoundCloud
+
+Perfil de música, não de carreira. Não tem link no site.
+
+### O que é mantido
+
+| Seção | Conteúdo | Origem |
+| --- | --- | --- |
+| Bio | Texto curto em inglês, em 3ª pessoa: guitarrista baseado em Belo Horizonte; em 2011 passou a publicar faixas instrumentais, que ganharam letras e melodias de voz do cantor inglês Johnny Gray (Neder & Gray); gravação à distância (guitarras e baixo em Belo Horizonte, vozes em Leeds); rock e hard rock dos anos 1970; influências Gary Moore, Steve Vai, Joe Satriani e Zakk Wylde | Seção "Music" do site ([`en/index.html`](../en/index.html)) |
+
+### Como atualizar
+
+1. Edite a bio no próprio SoundCloud, com a sessão do titular.
+2. Mantenha a bio alinhada à seção "Music" do site: ao mudar uma, revise a outra.
+
 ## Outros perfis ligados ao site
 
 Referenciados pelo site, mas sem edições registradas até agora:
@@ -150,3 +166,4 @@ Referenciados pelo site, mas sem edições registradas até agora:
 | 2026-11-25 | MyGreenhouse | Perfil atualizado em inglês: About you, 11 cargos, formação, 25 competências, GitHub e site, país do telefone e localização, preferências de trabalho |
 | 2026-11-25 | Glassdoor e Indeed | Perfis preenchidos em português: cabeçalho do perfil, Currículo Indeed (resumo, 11 cargos, formação, 27 competências, idiomas, certificação, prêmios e links), preferências de vagas, visibilidade e empresas bloqueadas definidas pelo titular |
 | 2026-11-26 | LinkedIn, MyGreenhouse, Glassdoor e Indeed | Ano de conclusão de Engenharia de Computação (PUC Minas) corrigido de 2017 para 2020, também no site e nos currículos |
+| 2026-11-28 | SoundCloud | Bio em inglês escrita a partir da seção "Music" do site |
