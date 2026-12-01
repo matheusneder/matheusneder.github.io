@@ -22,6 +22,7 @@ Registro dos perfis mantidos em nome de Matheus Neder fora deste site: o que cad
 | MyGreenhouse | https://my.greenhouse.io/profile | Inglês | 2026-11-26 |
 | Glassdoor | https://www.glassdoor.com.br/member/profile | Português | 2026-11-26 |
 | Indeed | https://profile.indeed.com/ | Português | 2026-11-26 |
+| Escavador | https://matheusneder.escavador.com/ | Português | 2026-12-01 |
 | SoundCloud | (endereço a registrar) | Inglês | 2026-11-28 |
 
 Glassdoor e Indeed são da mesma empresa e compartilham o perfil: o que é editado em um aparece no outro (veja [Glassdoor e Indeed](#glassdoor-e-indeed)).
@@ -134,6 +135,45 @@ O Indeed mostra "3 informações incompletas" no currículo: são o telefone e a
 - Dois cargos estão traduzidos aqui e não no LinkedIn em português: "Pesquisador de Iniciação Científica" (LinkedIn: "Undergraduate Research Assistant") e "Administrador de Sistemas" (LinkedIn: "Sysadmin").
 - "Students to Business Program" (curso) não foi cadastrado.
 
+## Escavador
+
+Perfil público em português. Quase todo o conteúdo (formação, formação complementar, idiomas, áreas de atuação, eventos, produções, projeto de pesquisa e prêmios) é importado do Currículo Lattes. Só o "Histórico profissional" é editado à mão no próprio Escavador.
+
+### O que é mantido
+
+| Seção | Conteúdo | Origem |
+| --- | --- | --- |
+| Histórico profissional | 10 cargos: os 9 do currículo (TOTVS, Banco Mercantil, Itaú Unibanco, Banco Olé Consignado / Santander Brasil, WebAula, CONAB, AHMG / Hospital Vila da Serra, Programador e Administrador de Sistemas, os dois últimos como "Autônomo") e a monitoria na PUC Minas (2009 a 2010), vinda do Lattes. Os 5 principais usam os textos do site em texto corrido, terminando com uma linha de tecnologias; os dois autônomos usam o texto do currículo reescrito em 3ª pessoa | Seção "Experiência" do site e currículos |
+| Cabeçalho ("Engenheiro da Computação", Belo Horizonte), serviços e seções importadas do Lattes | Não alterados | Lattes |
+
+Detalhes do histórico:
+
+- **WebAula:** mantém o nome da empresa vindo do Lattes ("Webaula Produtos e Serviços para Educação S.A.", com link para a página da empresa no Escavador); a descrição cita "atual UOL Edtech".
+- **CONAB:** recebeu o cargo "Estagiário" e manteve a descrição do Lattes ("Vínculo: Bolsista, Enquadramento Funcional: Estagiário, Carga horária: 20").
+- **AHMG:** o site e os currículos não têm texto para este cargo, mas a descrição é obrigatória. Foi usada uma frase curta, sem informação nova.
+- **Itaú Unibanco:** o portal só aceita ano, então o período aparece como "2021 - 2021"; a descrição diz "de abril a outubro de 2021".
+- **Programador e Administrador de Sistemas:** o site junta os dois num item só ("Programador e administrador de sistemas"); aqui ficam separados, como nos currículos e nos outros portais.
+
+### Como atualizar
+
+1. Abra https://matheusneder.escavador.com/ no Chrome com a sessão do titular (aparece o botão "Editar perfil").
+2. Em "Histórico profissional", use "+ Adicionar experiência profissional" para um cargo novo, ou o menu de três pontos de cada cargo para "Editar" ou "Excluir".
+3. Cuidados conhecidos:
+   - O período só tem ano, sem mês. Para o cargo atual, marque "Trabalho aqui atualmente": o perfil mostra só o ano de início ("2024").
+   - A descrição é obrigatória e não aceita quebra de linha (o Enter é ignorado e as linhas ficam grudadas). Escreva em texto corrido, sem marcadores.
+   - O nome da empresa é um campo de autocompletar com nomes já cadastrados no portal. Sem sugestão adequada, clique fora da lista (no título do formulário) para manter o texto digitado.
+   - "Adicionar atividade" cria subitens com mês, ano e descrição; não são usados.
+   - A ordem dos cargos é do portal (ano de início, do mais recente ao mais antigo). Com o mesmo ano de início, o Itaú aparece antes do Banco Mercantil.
+   - Os formulários não têm opção de notificar seguidores.
+   - O botão "Atualizar Lattes" reimporta os dados do Lattes. As seções editadas no portal aparecem marcadas como "dados editados pelo usuário", mas não foi verificado se a reimportação preserva essas edições. Confira o histórico depois de usar o botão.
+4. Recarregue o perfil e confira cada cargo.
+
+### Divergências conhecidas
+
+- A monitoria na PUC Minas (2009 a 2010), vinda do Lattes, não está no site nem nos currículos. Foi mantida por decisão do titular.
+- O período do Itaú aparece como "2021 - 2021" (o site diz "abr 2021 a out 2021").
+- As seções importadas do Lattes usam os textos de lá, diferentes do site: por exemplo, o ACM ICPC 2009 aparece como "Honorable Mention" e o Lean Six Sigma Yellow Belt aparece ligado ao Banco Olé Bonsucesso Consignado.
+
 ## SoundCloud
 
 Perfil de música, não de carreira. Não tem link no site.
@@ -167,3 +207,4 @@ Referenciados pelo site, mas sem edições registradas até agora:
 | 2026-11-25 | Glassdoor e Indeed | Perfis preenchidos em português: cabeçalho do perfil, Currículo Indeed (resumo, 11 cargos, formação, 27 competências, idiomas, certificação, prêmios e links), preferências de vagas, visibilidade e empresas bloqueadas definidas pelo titular |
 | 2026-11-26 | LinkedIn, MyGreenhouse, Glassdoor e Indeed | Ano de conclusão de Engenharia de Computação (PUC Minas) corrigido de 2017 para 2020, também no site e nos currículos |
 | 2026-11-28 | SoundCloud | Bio em inglês escrita a partir da seção "Music" do site |
+| 2026-12-01 | Escavador | Perfil registrado. "Histórico profissional" alinhado ao site e aos currículos: WebAula corrigida (cargo "Analista Desenvolvedor", período 2013 a 2017, não mais atual, e descrição do site), cargo "Estagiário" na CONAB e 7 cargos adicionados (TOTVS, Banco Mercantil, Itaú Unibanco, Banco Olé Consignado, AHMG e os dois autônomos). Monitoria na PUC Minas mantida |
