@@ -105,7 +105,7 @@ Por decisão editorial, os textos não usam o travessão (—); prefira vírgula
 Ao alterar conteúdo, revise também:
 
 - `<title>`, `meta description` e `og:*` no `<head>` de cada idioma;
-- o bloco JSON-LD (`jobTitle`, `worksFor`, `knowsAbout`, `award`, `sameAs`, `dateModified`);
+- o bloco JSON-LD (`jobTitle`, `worksFor`, `knowsAbout`, `award`, `sameAs`, `dateModified` — data e hora com fuso, ex. `2026-12-04T23:00:00-03:00`, exigido pelo Google);
 - `lastmod` em `sitemap.xml`;
 - o ano no rodapé;
 - os currículos em `cv/`, nos dois idiomas (veja [Currículo](#currículo-cv)).
