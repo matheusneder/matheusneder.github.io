@@ -21,11 +21,11 @@
      Light value first, dark value second, same as main.css.                  */
   :root {
     /* Text gradient stops (headings) */
-    /* Mixed 40% into --c-text: both ends keep >= 4.5:1, so the mix does too */
-    --psy-t1: color-mix(in oklab, light-dark(#1f5f5b, #7fc4ba) 40%, var(--c-text));
-    --psy-t2: color-mix(in oklab, light-dark(#34509c, #9fb4ff) 40%, var(--c-text));
-    --psy-t3: color-mix(in oklab, light-dark(#6a3ea6, #cfa8f7) 40%, var(--c-text));
-    --psy-t4: color-mix(in oklab, light-dark(#962e66, #f3a3c6) 40%, var(--c-text));
+    /* Mixed 60% into --c-text: both ends keep >= 4.5:1, so the mix does too */
+    --psy-t1: color-mix(in oklab, light-dark(#1f5f5b, #7fc4ba) 60%, var(--c-text));
+    --psy-t2: color-mix(in oklab, light-dark(#34509c, #9fb4ff) 60%, var(--c-text));
+    --psy-t3: color-mix(in oklab, light-dark(#6a3ea6, #cfa8f7) 60%, var(--c-text));
+    --psy-t4: color-mix(in oklab, light-dark(#962e66, #f3a3c6) 60%, var(--c-text));
 
     /* Decorative colours (rings, bar, blobs): not used for text */
     --psy-d1: light-dark(#2a9d8f, #7fc4ba);
@@ -33,18 +33,18 @@
     --psy-d3: light-dark(#d6409f, #f08ccf);
     --psy-d4: light-dark(#f4a259, #f6c177);
 
-    /* Intensity: the layer runs at 40% of its original strength. Colours are
-       mixed 40% into the page colours; blob alphas and animation amplitudes
-       are scaled by 0.4. */
-    --psy-m1: color-mix(in oklab, var(--psy-d1) 40%, var(--c-bg));
-    --psy-m2: color-mix(in oklab, var(--psy-d2) 40%, var(--c-bg));
-    --psy-m3: color-mix(in oklab, var(--psy-d3) 40%, var(--c-bg));
-    --psy-m4: color-mix(in oklab, var(--psy-d4) 40%, var(--c-bg));
+    /* Intensity: the layer runs at 60% of its original strength. Colours are
+       mixed 60% into the page colours; blob alphas and animation amplitudes
+       are scaled by 0.6. */
+    --psy-m1: color-mix(in oklab, var(--psy-d1) 60%, var(--c-bg));
+    --psy-m2: color-mix(in oklab, var(--psy-d2) 60%, var(--c-bg));
+    --psy-m3: color-mix(in oklab, var(--psy-d3) 60%, var(--c-bg));
+    --psy-m4: color-mix(in oklab, var(--psy-d4) 60%, var(--c-bg));
 
-    --psy-blob1: light-dark(rgb(42 157 143 / 0.06), rgb(127 196 186 / 0.04));
-    --psy-blob2: light-dark(rgb(108 99 255 / 0.044), rgb(140 120 255 / 0.048));
-    --psy-blob3: light-dark(rgb(214 64 159 / 0.036), rgb(230 90 180 / 0.032));
-    --psy-blob4: light-dark(rgb(244 162 89 / 0.048), rgb(246 193 119 / 0.024));
+    --psy-blob1: light-dark(rgb(42 157 143 / 0.09), rgb(127 196 186 / 0.06));
+    --psy-blob2: light-dark(rgb(108 99 255 / 0.066), rgb(140 120 255 / 0.072));
+    --psy-blob3: light-dark(rgb(214 64 159 / 0.054), rgb(230 90 180 / 0.048));
+    --psy-blob4: light-dark(rgb(244 162 89 / 0.072), rgb(246 193 119 / 0.036));
 
     --psy-rainbow: linear-gradient(90deg, var(--psy-m1), var(--psy-m2), var(--psy-m3), var(--psy-m4), var(--psy-m1));
   }
@@ -220,11 +220,11 @@
 
   @keyframes psy-hue {
     from { filter: hue-rotate(0deg); }
-    to   { filter: hue-rotate(20deg); }
+    to   { filter: hue-rotate(30deg); }
   }
   @keyframes psy-drift {
     from { transform: rotate(0deg) scale(1); }
-    to   { transform: rotate(16deg) scale(1.048) translateY(-1.6%); }
+    to   { transform: rotate(24deg) scale(1.072) translateY(-2.4%); }
   }
   @keyframes psy-progress {
     from { transform: scaleX(0); }
@@ -232,25 +232,25 @@
   }
   @keyframes psy-turn {
     from { --psy-angle: 0deg;   --psy-p: 0; }
-    to   { --psy-angle: 144deg; --psy-p: 0.4; }
+    to   { --psy-angle: 216deg; --psy-p: 0.6; }
   }
   @keyframes psy-sheen {
     from { background-position: 0% 50%; }
-    to   { background-position: 40% 50%; }
+    to   { background-position: 60% 50%; }
   }
   @keyframes psy-rise {
-    from { transform: translateY(0.5rem); }
+    from { transform: translateY(0.75rem); }
     to   { transform: none; }
   }
   @keyframes psy-glow {
     0%   { opacity: 0; filter: hue-rotate(0deg); }
     40%  { opacity: 0.9; }
     60%  { opacity: 0.9; }
-    100% { opacity: 0; filter: hue-rotate(48deg); }
+    100% { opacity: 0; filter: hue-rotate(72deg); }
   }
   @keyframes psy-wash {
-    from { filter: hue-rotate(-16deg); }
-    to   { filter: hue-rotate(16deg); }
+    from { filter: hue-rotate(-24deg); }
+    to   { filter: hue-rotate(24deg); }
   }
 
   /* 4. Forced colours (Windows High Contrast): back to plain system colours */
