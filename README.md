@@ -78,7 +78,7 @@ O domínio assumido é **`https://matheusneder.com/`** (nome do repositório). S
 | Arquivo | O que depende do domínio |
 | --- | --- |
 | `index.html`, `pt-br/index.html`, `en/index.html` | `canonical`, `hreflang`, `og:url`, `og:image` e URLs do JSON-LD |
-| `sitemap.xml` | Todas as URLs |
+| `sitemap.xml` | URLs de `/pt-br/` e `/en/` (a raiz só aparece como `x-default`, pois redireciona para o idioma) |
 | `robots.txt` | Endereço do sitemap |
 | `assets/images/og-image.jpg` | O texto "matheusneder.com" está na imagem (regerar se o domínio mudar) |
 
