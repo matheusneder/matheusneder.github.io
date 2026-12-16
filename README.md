@@ -16,9 +16,10 @@ O site é **100% estático**: HTML5 semântico, CSS e JavaScript puro. Não há 
 ├── robots.txt
 ├── sitemap.xml           Com alternates hreflang
 ├── llms.txt              Resumo do site e mapa de links para LLMs (padrão llmstxt.org), inclui os currículos
+├── 98883a62….txt         Chave do IndexNow (veja IndexNow)
 ├── docs/perfis.md        Perfis mantidos em outros portais (não publicado no site)
 ├── cv/                   Currículos em Markdown (pt e en), publicados com os PDFs em /cv/
-├── scripts/              check_site.py (validação) e build_cv.py (PDFs e listagem de /cv/)
+├── scripts/              check_site.py (validação), build_cv.py (PDFs e listagem de /cv/) e indexnow.py (aviso aos buscadores)
 └── assets/
     ├── css/main.css      Todo o estilo; tokens de design no topo (variáveis CSS)
     ├── css/psychedelic.css  Camada opcional de efeitos psicodélicos leves (cores e rolagem)
@@ -42,7 +43,7 @@ Depois, acesse `http://localhost:8080/` (a raiz redireciona para `/pt-br/` ou `/
 
 Basta publicar a pasta inteira como site estático, na raiz do domínio. A única etapa de build gera a pasta `/cv/` (veja [Currículo](#currículo-cv)); sem ela, `/cv/` publica só os arquivos Markdown, sem PDFs nem listagem.
 
-- **GitHub Pages (configuração atual):** o workflow `.github/workflows/pages.yml` valida o site (`scripts/check_site.py`) e gera a pasta `/cv/` em todo push e pull request e, em push na `master`, publica no GitHub Pages. Veja a seção abaixo.
+- **GitHub Pages (configuração atual):** o workflow `.github/workflows/pages.yml` valida o site (`scripts/check_site.py`) e gera a pasta `/cv/` em todo push e pull request e, em push na `master`, publica no GitHub Pages e avisa o IndexNow das páginas alteradas. Veja as seções abaixo.
 - **Cloudflare Pages / Netlify:** crie o projeto apontando para o repositório, sem comando de build e com diretório de saída `/` (raiz). O `404.html` também é reconhecido automaticamente.
 - **Servidor web convencional (Nginx, Apache etc.):** copie os arquivos para o *document root* e configure `404.html` como página de erro (`error_page 404 /404.html;` no Nginx, `ErrorDocument 404 /404.html` no Apache).
 
@@ -72,6 +73,17 @@ Confira os IPs na [documentação do GitHub](https://docs.github.com/pages/confi
 
 **4. Domínio no GitHub.** O arquivo `CNAME` (com `matheusneder.com`) já vai no deploy. Em *Settings → Pages → Custom domain* confirme `matheusneder.com`, aguarde a verificação do DNS e marque **Enforce HTTPS** (o certificado leva alguns minutos). Com o domínio próprio ativo, `matheusneder.github.io` e `www.matheusneder.com` redirecionam para `https://matheusneder.com`.
 
+### IndexNow (Bing e outros buscadores)
+
+O [IndexNow](https://www.indexnow.org/) avisa os buscadores que o suportam (Bing, Yandex, Seznam, Naver e outros) que uma URL mudou, para que a rastreiem logo, sem esperar a próxima visita. Uma única requisição a `api.indexnow.org` chega a todos. O Google não participa: para ele vale o Search Console. O motivo principal é o Bing, cujo índice alimenta a busca do ChatGPT e o Copilot. Em dezembro de 2026, o Bing ainda não tinha nenhuma página do site indexada.
+
+- **Chave:** o arquivo `98883a62cc8c9175ab8a34e7708ed33a.txt`, na raiz, contém o próprio nome (sem `.txt`) e é publicado em `https://matheusneder.com/98883a62cc8c9175ab8a34e7708ed33a.txt`, onde os buscadores o leem para confirmar que o aviso vem do site. A chave é pública por natureza; não é segredo.
+- **Envio:** o job `indexnow` do workflow roda depois do deploy, em push na `master`, e executa `scripts/indexnow.py --since <commit anterior>`. O script pega as URLs do `sitemap.xml`, associa cada uma ao seu arquivo (`/en/` → `en/index.html`) e envia só as que mudaram no push. Quando nenhuma página mudou (por exemplo, um push só no README ou em `docs/`), nada é enviado. Envia todas na execução manual (*Run workflow*), quando o commit anterior não está no histórico e quando a chave é nova (por isso o primeiro deploy com o IndexNow já envia as duas páginas).
+- **Fora do envio:** o `llms.txt` e os currículos de `/cv/` não estão no `sitemap.xml`, então não são enviados: o objetivo é indexar as páginas, não esses arquivos.
+- **Testar sem enviar:** `python scripts/indexnow.py --dry-run` mostra o corpo da requisição; com `--since <commit>`, só as páginas alteradas desde aquele commit.
+- **Trocar a chave:** gere 32 dígitos hexadecimais (por exemplo, `python -c "import secrets; print(secrets.token_hex(16))"`), crie `<chave>.txt` com a chave como conteúdo, apague o arquivo antigo e troque o nome dele no passo *Assemble publishable files* do workflow. O `scripts/check_site.py` falha se houver mais de uma chave, se o conteúdo não bater com o nome ou se o workflow não publicar o arquivo.
+- **Acompanhar:** os envios aparecem no [Bing Webmaster Tools](https://www.bing.com/webmasters), em *IndexNow*, depois que o site for cadastrado lá (dá para importar do Google Search Console).
+
 ## Domínio definitivo
 
 O domínio assumido é **`https://matheusneder.com/`** (nome do repositório). Se for outro, substitua `https://matheusneder.com` em todos os arquivos abaixo:
@@ -82,6 +94,7 @@ O domínio assumido é **`https://matheusneder.com/`** (nome do repositório). S
 | `sitemap.xml` | URLs de `/pt-br/` e `/en/` (a raiz só aparece como `x-default`, pois redireciona para o idioma) |
 | `robots.txt` | Endereço do sitemap |
 | `llms.txt` | URLs das páginas, das seções (âncoras) e dos currículos |
+| `scripts/check_site.py`, `scripts/indexnow.py` | Constante `DOMAIN` (sem `https://`, fora do alcance do comando abaixo) |
 | `assets/images/og-image.jpg` | O texto "matheusneder.com" está na imagem (regerar se o domínio mudar) |
 
 Um comando que faz a substituição em todos os arquivos de texto (PowerShell):
@@ -231,6 +244,6 @@ Dados pessoais do currículo que não agregam à apresentação profissional (es
 - **Sem JavaScript, nada se perde:** conteúdo, navegação, seletor de idioma e vídeo (como link) funcionam; o JS só adiciona alternância de tema, persistência de idioma, destaque da seção atual e carregamento do vídeo sob demanda.
 - **Desempenho:** duas fontes variáveis (~73 KB no total) pré-carregadas, imagens em WebP com dimensões explícitas (sem *layout shift*), `loading="lazy"` fora da primeira dobra, `fetchpriority="high"` no retrato, um CSS e um JS pequenos.
 - **Acessibilidade (WCAG 2.2 AA como referência):** HTML semântico, link "pular para o conteúdo", foco visível, rótulos em controles e links de ícone, contraste verificado nos dois temas, suporte a `prefers-reduced-motion`.
-- **SEO:** títulos e descrições por idioma, `canonical`, `hreflang` com `x-default`, Open Graph, `robots.txt`, `sitemap.xml` com alternates e JSON-LD (`WebSite`, `ProfilePage`, `Person`).
+- **SEO:** títulos e descrições por idioma, `canonical`, `hreflang` com `x-default`, Open Graph, `robots.txt`, `sitemap.xml` com alternates e JSON-LD (`WebSite`, `ProfilePage`, `Person`). O deploy avisa o IndexNow das páginas alteradas (veja [IndexNow](#indexnow-bing-e-outros-buscadores)).
 - **LLMs:** `llms.txt` na raiz com o resumo do perfil e os links comentados (inclusive para os currículos em Markdown), descoberto pelas páginas via `rel="describedby"`.
 - **Sem barras de proficiência:** competências agrupadas por área, com as tecnologias usadas na prática.
