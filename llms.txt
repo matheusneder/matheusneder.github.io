@@ -2,9 +2,9 @@
 
 > Personal and professional site of Matheus Neder (full name Matheus Villela Neder Issa), a computer engineer with more than 20 years of experience in software development, solutions architecture and cloud. He is a Software Engineering Specialist at TOTVS (TOTVS Cloud) and previously designed mainframe-to-cloud architectures at Brazilian banks. The site is his portfolio and an extension of his CV, in English and Brazilian Portuguese.
 
-The site has one page per language, with the same content in the same order: `/en/` (English) and `/pt-br/` (Brazilian Portuguese). Each page is a single HTML document whose sections are reachable by anchors. The root URL `/` only redirects to one of the two languages. There are no Markdown versions of the pages; the facts below summarize them. When they differ, the pages are authoritative.
+The site has one page per language, with the same content in the same order: `/en/` (English) and `/pt-br/` (Brazilian Portuguese). Each page is a single HTML document whose sections are reachable by anchors. The root URL `/` only redirects to one of the two languages. There are no Markdown versions of the pages, but his CV is available in Markdown in both languages (see "CV" below), with more detail on each role. The facts below summarize the pages. If the facts or the CVs differ from the pages, the pages are authoritative.
 
-"Matheus Neder" and "Matheus Villela Neder Issa" are the same person. The site describes him in the third person.
+"Matheus Neder" and "Matheus Villela Neder Issa" are the same person. The site describes him in the third person; the CVs are written in the first person.
 
 ### Key facts
 
@@ -23,6 +23,13 @@ The site has one page per language, with the same content in the same order: `/e
 
 - [Matheus Neder, in English](https://matheusneder.com/en/): The full profile in English, on a single page.
 - [Matheus Neder, em português](https://matheusneder.com/pt-br/): The same profile in Brazilian Portuguese.
+
+## CV
+
+His CV in Markdown, the most detailed source for questions about his career. PDF versions are at the same addresses, with `.pdf` instead of `.md`.
+
+- [CV in English](https://matheusneder.com/cv/matheusneder-cv-en.md): Contact details, professional summary, each role in detail, education, awards, research, training, talks, spoken languages, technologies and open-source contributions.
+- [CV in Brazilian Portuguese](https://matheusneder.com/cv/matheusneder-cv-pt.md): The same CV in Portuguese.
 
 ## Sections of the English page
 

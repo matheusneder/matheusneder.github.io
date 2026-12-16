@@ -15,7 +15,7 @@ O site é **100% estático**: HTML5 semântico, CSS e JavaScript puro. Não há 
 ├── favicon.svg
 ├── robots.txt
 ├── sitemap.xml           Com alternates hreflang
-├── llms.txt              Resumo do site e mapa de links para LLMs (padrão llmstxt.org)
+├── llms.txt              Resumo do site e mapa de links para LLMs (padrão llmstxt.org), inclui os currículos
 ├── docs/perfis.md        Perfis mantidos em outros portais (não publicado no site)
 ├── cv/                   Currículos em Markdown (pt e en), publicados com os PDFs em /cv/
 ├── scripts/              check_site.py (validação) e build_cv.py (PDFs e listagem de /cv/)
@@ -81,7 +81,7 @@ O domínio assumido é **`https://matheusneder.com/`** (nome do repositório). S
 | `index.html`, `pt-br/index.html`, `en/index.html` | `canonical`, `hreflang`, `og:url`, `og:image` e URLs do JSON-LD |
 | `sitemap.xml` | URLs de `/pt-br/` e `/en/` (a raiz só aparece como `x-default`, pois redireciona para o idioma) |
 | `robots.txt` | Endereço do sitemap |
-| `llms.txt` | URLs das páginas e das seções (âncoras) |
+| `llms.txt` | URLs das páginas, das seções (âncoras) e dos currículos |
 | `assets/images/og-image.jpg` | O texto "matheusneder.com" está na imagem (regerar se o domínio mudar) |
 
 Um comando que faz a substituição em todos os arquivos de texto (PowerShell):
@@ -129,7 +129,7 @@ No workflow, `scripts/build_cv.py` monta a pasta `_site/cv/` com:
 - um PDF de cada um (mesmo nome, extensão `.pdf`), em A4, impresso pelo Chrome headless (já instalado no runner do GitHub) com as fontes e a cor de destaque do site. As fontes variáveis são convertidas em pesos estáticos antes da impressão: o Chrome embute fontes variáveis como contornos (Type3), o que atrapalha a extração de texto pelos sistemas de recrutamento (ATS);
 - um `index.html` com a listagem da pasta, porque o GitHub Pages não lista diretórios.
 
-O resultado fica em `https://matheusneder.com/cv/`. **O site não tem links para essa pasta**, que também não está no `sitemap.xml`: o endereço é para ser enviado diretamente. Em pull requests, os arquivos gerados podem ser baixados no artefato `cv` da execução do workflow.
+O resultado fica em `https://matheusneder.com/cv/`. **As páginas do site não têm links para essa pasta**, que também não está no `sitemap.xml`: o endereço é para ser enviado diretamente. A exceção é o [`llms.txt`](#llmstxt), que aponta para os dois arquivos Markdown para que LLMs e agentes os encontrem (e, com eles, o telefone). Em pull requests, os arquivos gerados podem ser baixados no artefato `cv` da execução do workflow.
 
 O estilo do PDF pressupõe a estrutura atual dos arquivos: `#` com o nome, seguido da lista de contatos; `##` para as seções; `###` para cada cargo, seguido de uma linha em negrito com empresa e período.
 
@@ -147,12 +147,12 @@ A saída vai para `_site/cv/` (ignorada pelo git); outro destino pode ser passad
 
 ### `llms.txt`
 
-O arquivo [`llms.txt`](llms.txt), na raiz, segue a proposta [llms.txt](https://llmstxt.org/) (versão 2.1, novembro de 2026) e serve para LLMs e agentes lerem o site sem precisar interpretar o HTML: título (H1), resumo (citação), orientações e fatos principais, e seções H2 com listas de links comentados (páginas, seções, perfis, contribuições, repositórios e música). Está em inglês, com links para as duas versões do site.
+O arquivo [`llms.txt`](llms.txt), na raiz, segue a proposta [llms.txt](https://llmstxt.org/) (versão 2.1, novembro de 2026) e serve para LLMs e agentes lerem o site sem precisar interpretar o HTML: título (H1), resumo (citação), orientações e fatos principais, e seções H2 com listas de links comentados (páginas, currículos, seções, perfis, contribuições, repositórios e música). Está em inglês, com links para as duas versões do site.
 
-- Os fatos resumem `en/index.html`; ao mudar o conteúdo do site, atualize também o `llms.txt`. Mantenha o padrão de texto do site (terceira pessoa, sem travessão) e nenhum dado que o site não publique (o telefone, por exemplo, fica de fora).
+- Os fatos resumem `en/index.html`; ao mudar o conteúdo do site, atualize também o `llms.txt`. Mantenha o padrão de texto do site (terceira pessoa, sem travessão) e nenhum dado que as páginas não publiquem: o telefone, por exemplo, só aparece nos currículos para os quais o arquivo aponta.
 - As páginas apontam para ele com `<link rel="describedby">`, a forma de descoberta da proposta.
 - O `scripts/check_site.py` confere o H1 e se cada link para o próprio site leva a uma página e âncora existentes.
-- Não há versões Markdown das páginas (`index.md`), que a proposta recomenda mas não exige; a pasta `/cv/` também não é citada, já que o site não tem links para ela.
+- Não há versões Markdown das páginas (`index.md`), que a proposta recomenda mas não exige. No lugar delas, o arquivo aponta para os currículos em Markdown de `/cv/` (veja [Currículo](#currículo-cv)), que trazem o mesmo conteúdo com mais detalhes; se os nomes dos arquivos mudarem, atualize os links.
 
 ## Identidade visual
 
@@ -231,5 +231,5 @@ Dados pessoais do currículo que não agregam à apresentação profissional (es
 - **Desempenho:** duas fontes variáveis (~73 KB no total) pré-carregadas, imagens em WebP com dimensões explícitas (sem *layout shift*), `loading="lazy"` fora da primeira dobra, `fetchpriority="high"` no retrato, um CSS e um JS pequenos.
 - **Acessibilidade (WCAG 2.2 AA como referência):** HTML semântico, link "pular para o conteúdo", foco visível, rótulos em controles e links de ícone, contraste verificado nos dois temas, suporte a `prefers-reduced-motion`.
 - **SEO:** títulos e descrições por idioma, `canonical`, `hreflang` com `x-default`, Open Graph, `robots.txt`, `sitemap.xml` com alternates e JSON-LD (`WebSite`, `ProfilePage`, `Person`).
-- **LLMs:** `llms.txt` na raiz com o resumo do perfil e os links comentados, descoberto pelas páginas via `rel="describedby"`.
+- **LLMs:** `llms.txt` na raiz com o resumo do perfil e os links comentados (inclusive para os currículos em Markdown), descoberto pelas páginas via `rel="describedby"`.
 - **Sem barras de proficiência:** competências agrupadas por área, com as tecnologias usadas na prática.
