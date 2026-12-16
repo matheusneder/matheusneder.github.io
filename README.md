@@ -189,6 +189,7 @@ Por padrão o site segue o tema do sistema operacional (`prefers-color-scheme`).
 - **Raiz (`/`)**: usa a preferência salva (`localStorage` `lang`); se não houver, a primeira entrada portuguesa ou inglesa de `navigator.languages`; caso contrário, inglês. Sem JavaScript, mostra links para as duas versões.
 - **Seletor de idioma** (PT/EN no cabeçalho): são links comuns entre as versões; ao clicar, a escolha é salva e passa a valer na raiz.
 - Acessar `/pt-br/` ou `/en/` diretamente **nunca** redireciona.
+- **Search Console:** é esperado que `/en/` apareça como "Cópia, o Google e o usuário selecionaram uma página canônica diferente", com a raiz como canônica. O Googlebot executa o redirecionamento da raiz, chega a `/en/` e trata as duas URLs como a mesma página: indexa a raiz com o conteúdo em inglês, e `/pt-br/` continua indexada à parte. Isso não prejudica a busca, porque quem clica no resultado em inglês cai na raiz e é levado ao idioma do navegador. Só deixaria de acontecer se a raiz parasse de redirecionar na primeira visita. Também é esperado `http://matheusneder.com/` em "Página com redirecionamento" (vai para HTTPS).
 
 ## Dependências externas
 
