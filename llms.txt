@@ -1,0 +1,69 @@
+# Matheus Neder
+
+> Personal and professional site of Matheus Neder (full name Matheus Villela Neder Issa), a computer engineer with more than 20 years of experience in software development, solutions architecture and cloud. He is a Software Engineering Specialist at TOTVS (TOTVS Cloud) and previously designed mainframe-to-cloud architectures at Brazilian banks. The site is his portfolio and an extension of his CV, in English and Brazilian Portuguese.
+
+The site has one page per language, with the same content in the same order: `/en/` (English) and `/pt-br/` (Brazilian Portuguese). Each page is a single HTML document whose sections are reachable by anchors. The root URL `/` only redirects to one of the two languages. There are no Markdown versions of the pages; the facts below summarize them. When they differ, the pages are authoritative.
+
+"Matheus Neder" and "Matheus Villela Neder Issa" are the same person. The site describes him in the third person.
+
+### Key facts
+
+- Current role: Software Engineering Specialist at TOTVS, in TOTVS Cloud, since 2024. He designed and built a component that uses AI to interpret and rewrite SQL at runtime, so applications built for Microsoft SQL Server also run on Oracle Database and PostgreSQL. He also supports TOTVS Cloud operations (availability, performance, incidents).
+- Previous roles: Senior Solutions Architect at Banco Mercantil (2021 to 2024) and at Itaú Unibanco (April to October 2021); Solutions Architect leading the architecture team at Banco Olé Consignado, a Santander Brasil subsidiary (2017 to 2021); Software Developer at WebAula, now UOL Edtech (2013 to 2017).
+- Early career: intern at CONAB, the Brazilian National Supply Company (2012 to 2013); software developer at AHMG / Hospital Vila da Serra (2007 to 2009); freelance web developer and Linux systems administrator (2003 to 2009).
+- Main areas: solutions architecture and legacy modernization (mainframe to cloud); distributed and event-driven systems; cloud (AWS, GCP, Azure), Kubernetes and infrastructure as code; AI applied to software engineering; engineering practices (DDD, TDD and spec-driven development, SDD).
+- Technologies: C# / .NET, Java, Go, C / C++, Python, JavaScript; Apache Kafka, RabbitMQ, OpenTelemetry; Kubernetes, Docker, Terraform; SQL Server, PostgreSQL, Oracle, MySQL, Elasticsearch, Apache Solr; AI coding tools such as Claude Code, Codex, Antigravity, JetBrains Junie and Spec-kit.
+- Education: Bachelor's degree in Computer Engineering, Pontifical Catholic University of Minas Gerais (PUC Minas), Brazil, 2008 to 2020.
+- Awards: ACM ICPC, Brazilian National Finals (2009); Academic Excellence Award in Computer Engineering, PUC Minas (2008 and 2011).
+- Languages: Portuguese (native); English (advanced reading and writing, intermediate speaking).
+- Outside work: he plays guitar and recorded 1970s-influenced rock with English singer Johnny Gray as Neder & Gray, released on Spotify under the artist name Matheus Neder. He volunteered as a teacher of basic computer classes at PUC Minas.
+- Contact: matheusneder@gmail.com, or the LinkedIn and GitHub profiles listed below.
+
+## Site pages
+
+- [Matheus Neder, in English](https://matheusneder.com/en/): The full profile in English, on a single page.
+- [Matheus Neder, em português](https://matheusneder.com/pt-br/): The same profile in Brazilian Portuguese.
+
+## Sections of the English page
+
+The Portuguese page has the same sections, with the anchors `#sobre`, `#experiencia`, `#competencias`, `#projetos`, `#formacao` and `#musica`.
+
+- [About](https://matheusneder.com/en/#about): Career summary and main areas of work.
+- [Experience](https://matheusneder.com/en/#experience): Each role from 2003 to the present, with responsibilities and technologies.
+- [Expertise](https://matheusneder.com/en/#expertise): Areas of expertise and the tools used in each.
+- [Projects](https://matheusneder.com/en/#projects): Open-source contributions, selected repositories, research and talks.
+- [Education](https://matheusneder.com/en/#education): Degree, awards, additional training and spoken languages.
+- [Outside work](https://matheusneder.com/en/#music): Music (Neder & Gray) and volunteering.
+
+## Profiles on other sites
+
+- [LinkedIn](https://www.linkedin.com/in/matheus-neder-66b16a16/): Professional profile, in Portuguese and English.
+- [GitHub](https://github.com/matheusneder): Personal repositories and open-source contributions.
+- [Escavador](https://matheusneder.escavador.com/): Professional and academic profile on a Brazilian platform, in Portuguese.
+
+## Open-source contributions
+
+All of these pull requests were merged.
+
+- [kubernetes/kubernetes#87041](https://github.com/kubernetes/kubernetes/pull/87041): Fixed the docker.log format in the Fluentd add-on configuration (2020).
+- [kubernetes/website#10320](https://github.com/kubernetes/website/pull/10320): Fixed the vsphereVolume section link in the Kubernetes documentation (2018).
+- [kubernetes/website#9564](https://github.com/kubernetes/website/pull/9564): Another fix to the Kubernetes documentation (2018).
+- [PrismLibrary/Prism#1034](https://github.com/PrismLibrary/Prism/pull/1034): Added support for observing properties of complex types (ObservesProperty) to DelegateCommand in Prism, a .NET Foundation project (2017).
+
+## Selected repositories
+
+- [ai-trade-agent](https://github.com/matheusneder/ai-trade-agent): Experimental agent that trades cryptocurrency on Binance Spot, using technical analysis and market research from an LLM (Python).
+- [otc-vsts-agent-tasks](https://github.com/matheusneder/otc-vsts-agent-tasks): Azure DevOps pipeline tasks that build, test, analyze and deploy .NET Core and Node.js applications to Kubernetes with Helm (Bash).
+- [gemnsis](https://github.com/matheusneder/gemnsis): REST API prototype that simulates connections between people and suggests new ones (Clojure).
+- [maverick](https://github.com/matheusneder/maverick): Architecture template for .NET Core projects based on Hexagonal Architecture.
+- [otc-aspnetcore-apiboot](https://github.com/matheusneder/otc-aspnetcore-apiboot): Library of common ASP.NET Core API features (C#).
+- [helm-apply](https://github.com/matheusneder/helm-apply): Tool for installing and updating Kubernetes configurations with Helm.
+- [otc-pubsub](https://github.com/matheusneder/otc-pubsub): .NET Standard 2.0 library that wraps common publish/subscribe operations (C#).
+- [environmental-stressor](https://github.com/matheusneder/environmental-stressor): ASP.NET Core application for testing environments such as servers and clusters (C#).
+- [Xamarin.Forms.ImagePicker](https://github.com/matheusneder/Xamarin.Forms.ImagePicker): Image picker with cropping for Xamarin.Forms (C#).
+
+## Music
+
+- [Matheus Neder on Spotify](https://open.spotify.com/artist/2ZB9z4Bkj3iEiXHX3ApvSk): Tracks recorded as Neder & Gray.
+- [Neder & Gray on YouTube](https://www.youtube.com/nederandgray): The duo's YouTube channel.
+- [Whiplash.Net article](https://whiplash.net/materias/biografias/173452-nederandgray.html): Article about Neder & Gray (2013, in Portuguese).

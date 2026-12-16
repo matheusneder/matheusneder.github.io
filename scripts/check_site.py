@@ -2,6 +2,7 @@
 """Sanity checks for the static site (no dependencies).
 
 - every local href/src/srcset reference in the HTML files resolves to a file
+- llms.txt has its H1 and its links to the site resolve to pages and anchors
 - sitemap.xml is well-formed XML
 - CNAME contains exactly the expected custom domain
 """
@@ -52,6 +53,21 @@ for page in sorted(ROOT.glob("**/*.html")):
             target = target / "index.html"
         if not target.exists():
             errors.append(f"{page.relative_to(ROOT)}: broken reference '{ref}'")
+
+# llms.txt: starts with the H1 the llmstxt.org format requires, and every link
+# to this site points to an existing page and, when it has one, anchor.
+llms = (ROOT / "llms.txt").read_text(encoding="utf-8")
+if not llms.startswith("# "):
+    errors.append("llms.txt: must start with an H1 ('# Title')")
+for url in re.findall(r"\]\((https://" + re.escape(DOMAIN) + r"/[^)\s]*)\)", llms):
+    u = urlparse(url)
+    target = ROOT / unquote(u.path).lstrip("/")
+    if target.is_dir():
+        target = target / "index.html"
+    if not target.exists():
+        errors.append(f"llms.txt: broken link '{url}'")
+    elif u.fragment and f'id="{u.fragment}"' not in target.read_text(encoding="utf-8"):
+        errors.append(f"llms.txt: missing anchor in '{url}'")
 
 try:
     ET.parse(ROOT / "sitemap.xml")

@@ -15,6 +15,7 @@ O site é **100% estático**: HTML5 semântico, CSS e JavaScript puro. Não há 
 ├── favicon.svg
 ├── robots.txt
 ├── sitemap.xml           Com alternates hreflang
+├── llms.txt              Resumo do site e mapa de links para LLMs (padrão llmstxt.org)
 ├── docs/perfis.md        Perfis mantidos em outros portais (não publicado no site)
 ├── cv/                   Currículos em Markdown (pt e en), publicados com os PDFs em /cv/
 ├── scripts/              check_site.py (validação) e build_cv.py (PDFs e listagem de /cv/)
@@ -80,6 +81,7 @@ O domínio assumido é **`https://matheusneder.com/`** (nome do repositório). S
 | `index.html`, `pt-br/index.html`, `en/index.html` | `canonical`, `hreflang`, `og:url`, `og:image` e URLs do JSON-LD |
 | `sitemap.xml` | URLs de `/pt-br/` e `/en/` (a raiz só aparece como `x-default`, pois redireciona para o idioma) |
 | `robots.txt` | Endereço do sitemap |
+| `llms.txt` | URLs das páginas e das seções (âncoras) |
 | `assets/images/og-image.jpg` | O texto "matheusneder.com" está na imagem (regerar se o domínio mudar) |
 
 Um comando que faz a substituição em todos os arquivos de texto (PowerShell):
@@ -107,6 +109,7 @@ Ao alterar conteúdo, revise também:
 - `<title>`, `meta description` e `og:*` no `<head>` de cada idioma;
 - o bloco JSON-LD (`jobTitle`, `worksFor`, `knowsAbout`, `award`, `sameAs`, `dateModified` — data e hora com fuso, ex. `2026-12-04T23:00:00-03:00`, exigido pelo Google);
 - `lastmod` em `sitemap.xml`;
+- o `llms.txt` (veja [llms.txt](#llmstxt));
 - o ano no rodapé;
 - os currículos em `cv/`, nos dois idiomas (veja [Currículo](#currículo-cv)).
 
@@ -141,6 +144,15 @@ python scripts/build_cv.py
 ```
 
 A saída vai para `_site/cv/` (ignorada pelo git); outro destino pode ser passado como argumento.
+
+### `llms.txt`
+
+O arquivo [`llms.txt`](llms.txt), na raiz, segue a proposta [llms.txt](https://llmstxt.org/) (versão 2.1, novembro de 2026) e serve para LLMs e agentes lerem o site sem precisar interpretar o HTML: título (H1), resumo (citação), orientações e fatos principais, e seções H2 com listas de links comentados (páginas, seções, perfis, contribuições, repositórios e música). Está em inglês, com links para as duas versões do site.
+
+- Os fatos resumem `en/index.html`; ao mudar o conteúdo do site, atualize também o `llms.txt`. Mantenha o padrão de texto do site (terceira pessoa, sem travessão) e nenhum dado que o site não publique (o telefone, por exemplo, fica de fora).
+- As páginas apontam para ele com `<link rel="describedby">`, a forma de descoberta da proposta.
+- O `scripts/check_site.py` confere o H1 e se cada link para o próprio site leva a uma página e âncora existentes.
+- Não há versões Markdown das páginas (`index.md`), que a proposta recomenda mas não exige; a pasta `/cv/` também não é citada, já que o site não tem links para ela.
 
 ## Identidade visual
 
@@ -219,4 +231,5 @@ Dados pessoais do currículo que não agregam à apresentação profissional (es
 - **Desempenho:** duas fontes variáveis (~73 KB no total) pré-carregadas, imagens em WebP com dimensões explícitas (sem *layout shift*), `loading="lazy"` fora da primeira dobra, `fetchpriority="high"` no retrato, um CSS e um JS pequenos.
 - **Acessibilidade (WCAG 2.2 AA como referência):** HTML semântico, link "pular para o conteúdo", foco visível, rótulos em controles e links de ícone, contraste verificado nos dois temas, suporte a `prefers-reduced-motion`.
 - **SEO:** títulos e descrições por idioma, `canonical`, `hreflang` com `x-default`, Open Graph, `robots.txt`, `sitemap.xml` com alternates e JSON-LD (`WebSite`, `ProfilePage`, `Person`).
+- **LLMs:** `llms.txt` na raiz com o resumo do perfil e os links comentados, descoberto pelas páginas via `rel="describedby"`.
 - **Sem barras de proficiência:** competências agrupadas por área, com as tecnologias usadas na prática.
