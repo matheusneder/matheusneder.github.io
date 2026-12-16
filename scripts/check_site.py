@@ -5,6 +5,7 @@
 - llms.txt has its H1 and its links to the site resolve to pages and anchors
 - sitemap.xml is well-formed XML
 - CNAME contains exactly the expected custom domain
+- the IndexNow key file is unique, holds its own name and is published
 """
 import re
 import sys
@@ -77,6 +78,18 @@ except Exception as e:  # noqa: BLE001
 cname = (ROOT / "CNAME").read_text(encoding="utf-8").strip() if (ROOT / "CNAME").exists() else None
 if cname != DOMAIN:
     errors.append(f"CNAME must contain '{DOMAIN}', found {cname!r}")
+
+# IndexNow key (scripts/indexnow.py): one <32 hex digits>.txt at the root that
+# holds its own name, copied to the published site by the deploy workflow.
+keys = [p for p in ROOT.glob("*.txt") if re.fullmatch(r"[0-9a-f]{32}", p.stem)]
+if len(keys) != 1:
+    errors.append(f"IndexNow: expected one key file (<32 hex digits>.txt) at the root, found {len(keys)}")
+else:
+    key = keys[0]
+    if key.read_text(encoding="utf-8").strip() != key.stem:
+        errors.append(f"IndexNow: {key.name} must contain its own name, without '.txt'")
+    if key.name not in (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8"):
+        errors.append(f"IndexNow: {key.name} is not copied to the site in .github/workflows/pages.yml")
 
 if errors:
     print("\n".join(errors))

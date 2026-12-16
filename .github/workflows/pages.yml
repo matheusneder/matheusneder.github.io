@@ -34,10 +34,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
+      # The <32 hex digits>.txt file is the IndexNow key (see the indexnow job).
       - name: Assemble publishable files
         run: |
           mkdir _site
-          cp -r index.html 404.html favicon.svg robots.txt sitemap.xml llms.txt CNAME assets en pt-br _site/
+          cp -r index.html 404.html favicon.svg robots.txt sitemap.xml llms.txt 98883a62cc8c9175ab8a34e7708ed33a.txt CNAME assets en pt-br _site/
           touch _site/.nojekyll
       # /cv/: the Markdown CVs, their PDFs (headless Chrome, preinstalled on
       # the runner) and an index.html listing the folder. Not linked from the pages;
@@ -70,3 +71,22 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  indexnow:
+    name: Notify IndexNow
+    # After the deploy, so the key file and the new pages are already live.
+    # Sends only the sitemap pages whose HTML changed in this push.
+    if: github.event_name != 'pull_request'
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Send the changed pages
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: python scripts/indexnow.py --since "$BEFORE"
