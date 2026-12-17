@@ -1,10 +1,10 @@
 # Plano de ajustes do currículo, do site e dos perfis
 
-Plano para revisar o currículo ([`cv/`](../cv/), em português e inglês), o site e os perfis registrados em [`perfis.md`](perfis.md), a partir de uma avaliação automatizada do currículo e de uma revisão própria do conteúdo. **Nada foi executado ainda.**
+Plano para revisar o currículo ([`cv/`](../cv/), em português e inglês), o site e os perfis registrados em [`perfis.md`](perfis.md), a partir de uma avaliação automatizada do currículo e de uma revisão própria do conteúdo.
 
 - **Data:** 2026-12-17.
 - **Base:** avaliação do PDF em inglês feita por uma ferramenta de IA de revisão de currículos (o relatório não fica no repositório), somada à leitura dos dois currículos, das duas páginas do site, do [`llms.txt`](../llms.txt) e de [`perfis.md`](perfis.md).
-- **Situação:** planejado. Ao concluir, registrar o resultado em [`perfis.md`](perfis.md) e no [README](../README.md) e apagar este arquivo.
+- **Situação:** etapa 0 (confirmações) concluída em 2026-12-17; etapa 1 (site e currículos) em pull request em 2026-12-17; etapas 2 e 3 pendentes. Ao concluir, registrar o resultado em [`perfis.md`](perfis.md) e no [README](../README.md) e apagar este arquivo.
 
 > O repositório é público: valem aqui as mesmas restrições de [`perfis.md`](perfis.md) (sem telefone, e-mail, candidaturas, preferências de vaga e afins).
 
@@ -41,7 +41,9 @@ As verificações de ATS sem alerta (PDF com texto, uma coluna, seções padrão
 
 ### Autoria divergente
 
-A mesma conquista aparece com graus diferentes de responsabilidade no site e no currículo, e às vezes dentro do próprio site. Antes de reescrever, o titular confirma o verbo que descreve o papel real (veja a [etapa 0](#etapa-0-confirmações-do-titular)); sem resposta, vale o mais conservador. O verbo escolhido vale em todos os lugares: site, currículos e portais.
+A mesma conquista aparece com graus diferentes de responsabilidade no site e no currículo, e às vezes dentro do próprio site. O verbo escolhido vale em todos os lugares: site, currículos e portais.
+
+**Resolvido na [etapa 0](#etapa-0-confirmações-do-titular):** o titular conduziu as quatro, então vale o verbo forte em todas ("reformulou", "definiu", "adotou"; "redesigned", "set up", "adopted"). O que muda: Itaú no site e nos portais ("Participou da reformulação" passa a "Reformulou"); comissionamento no "Sobre" do site ("participou da reformulação", "helped redesign"); "Helped adopt" no site em inglês; e os quatro itens no currículo.
 
 | Conquista | Site | Currículo |
 | --- | --- | --- |
@@ -52,7 +54,7 @@ A mesma conquista aparece com graus diferentes de responsabilidade no site e no 
 
 ### Outras constatações
 
-1. **Currículo em inglês:** "Analyst Developer" (WebAula e AHMG) é tradução literal; o site e o LinkedIn em inglês usam "Software Developer". "Companhia Nacional do Abastecimento" deve ser "de Abastecimento". "S/A" e "S.A." podem sair dos nomes das empresas, como no site.
+1. **Currículo em inglês:** "Analyst Developer" (WebAula e AHMG) é tradução literal; o site e o LinkedIn em inglês usam "Software Developer". "Companhia Nacional do Abastecimento" deve ser "de Abastecimento" (o LinkedIn em português tem o mesmo erro). "S/A" e "S.A." podem sair dos nomes das empresas, como no site.
 2. **Primeira pessoa explícita:** quase toda frase do inglês começa com "I". O padrão de currículo é a primeira pessoa implícita, com o verbo no início ("Led", "Designed"; "Liderei", "Defini"). A regra de primeira pessoa de [`perfis.md`](perfis.md) continua, com esse ajuste.
 3. **Cabeçalho incompleto:** abaixo do nome só há contatos, sem título profissional, sem localização e sem o endereço do site.
 4. **Lacuna aparente de 2009 a 2012:** a iniciação científica (2010 a 2011) fica numa seção à parte. Como item de "Início de carreira", ela preenche o intervalo, como já acontece no LinkedIn.
@@ -82,7 +84,7 @@ Software Engineering and Architecture Specialist · Belo Horizonte, MG, Brazil
 - **Phone:** (como hoje)
 ```
 
-As duas linhas abaixo do nome ficam no mesmo parágrafo (dois espaços no fim da primeira), para o CSS atual de [`scripts/build_cv.py`](../scripts/build_cv.py) (`h1 + p` e `h1 + p + ul`) continuar valendo; se o nome completo pedir fonte menor, o ajuste é nesse CSS. O título do PDF, tirado do `#`, passa a ser "Matheus Neder - Curriculum Vitae" e "Matheus Neder - Currículo".
+As duas linhas abaixo do nome ficaram em parágrafos separados, sem depender de espaços no fim da linha: o CSS de [`scripts/build_cv.py`](../scripts/build_cv.py) mostra o nome completo em cinza (`h1 + p`), o cargo e a cidade em seminegrito (`h1 + p + p`) e os contatos em linha (`h1 + p + p + ul`). O título do PDF, tirado do `#`, passa a ser "Matheus Neder - Curriculum Vitae" e "Matheus Neder - Currículo".
 
 Seções, nesta ordem:
 
@@ -98,13 +100,15 @@ Seções, nesta ordem:
 4. **Início de carreira**, uma linha por item:
    - Estagiário, CONAB (2012 a 2013);
    - Pesquisador de iniciação científica, PUC Minas (2010 a 2011), com a apresentação no seminário de 2011;
-   - Analista Desenvolvedor, AHMG / Hospital Vila da Serra (2007 a 2009);
+   - Analista Desenvolvedor, AHMG / Hospital Vila da Serra (2007 a 2009), com a frase definida na [etapa 0](#etapa-0-confirmações-do-titular);
    - Programador e administrador de sistemas Linux, autônomo (2003 a 2009): sistemas web em PHP, MySQL e JavaScript para empresas locais e servidores Apache, Postfix e MySQL.
 5. **Formação e prêmios**: graduação em Engenharia de Computação (PUC Minas, 2008 a 2020); Destaque Acadêmico (2008 e 2011); ACM ICPC, fase final brasileira (2009), com a redação do site.
 6. **Código aberto e palestras**: as contribuições (Kubernetes, documentação do Kubernetes e Prism) em uma ou duas linhas, com os links, e a palestra de 2018.
 7. **Idiomas**, em uma linha.
 
 Saem do currículo os parágrafos de reflexão ([lista abaixo](#frases-a-remover)) e a lista "Principais abordagens e tecnologias" do Mercantil, que vira a linha "Tecnologias". Também saem, mas continuam no site ou nos perfis, os clientes dos projetos autônomos, a formação complementar e as tecnologias antigas. Se ainda passar de duas páginas, cortar nesta ordem: a linha "Também trabalhei com", o último bullet do WebAula e a palestra.
+
+**Como ficou na etapa 1:** a primeira versão deu três páginas. Para chegar a duas, saíram a linha "Também trabalhei com", o último bullet do WebAula e o último do Mercantil (apoio às equipes de negócio); Idiomas virou a última linha das competências; a palestra ficou só com o tema e o evento; os links de código aberto mostram só o número do pull request; e as frases do início de carreira e de alguns bullets ficaram mais curtas. A descrição da AHMG no currículo é uma versão resumida da definida na etapa 0; o site usa a frase inteira.
 
 ### Regras de redação
 
@@ -146,18 +150,18 @@ Sem o componente de SQL e sem números além dos 20 anos. A menção genérica a
 
 ### Exemplo de cargo reescrito
 
-O Olé Consignado em inglês, para mostrar o formato. Os trechos entre colchetes dependem da [etapa 0](#etapa-0-confirmações-do-titular).
+O Olé Consignado em inglês, para mostrar o formato, já com as respostas da [etapa 0](#etapa-0-confirmações-do-titular).
 
 ```markdown
 ### Solutions Architect
 
-**Banco Olé Consignado / Santander Brasil | [mês] 2017 - [mês] 2021**
+**Banco Olé Consignado / Santander Brasil | Jun 2017 - Apr 2021**
 
 Led the solutions architecture team at Olé Consignado, then a Santander subsidiary, working on infrastructure modernization and technical decisions for the payroll-loan business.
 
 - Helped roll out one of the first on-premises Kubernetes clusters in Belo Horizonte, to run microservices and support DevOps practices.
-- [Redesigned / Helped redesign] the commission services around asynchronous messaging with Apache Kafka, making them easier to scale and trace.
-- [Set up / Helped set up] a development process with regular code reviews and minimum automated test coverage, reducing rework.
+- Redesigned the commission services around asynchronous messaging with Apache Kafka, making them easier to scale and trace.
+- Set up a development process with regular code reviews and minimum automated test coverage, reducing rework.
 - Gave internal training sessions and talks on software engineering, architecture and DevOps.
 
 Technologies: Kubernetes, Apache Kafka, .NET, microservices, DevOps.
@@ -169,11 +173,12 @@ O site já está no formato que o feedback pede (contexto e bullets, terceira pe
 
 1. **Localização visível** na linha do cargo, no topo, com o `<span>` que o CSS já prevê e hoje não é usado (`.hero .role span`): "Especialista em Engenharia e Arquitetura de Software · Belo Horizonte, MG" e "Software Engineering and Architecture Specialist · Belo Horizonte, Brazil". A grade `.facts` tem três colunas fixas; um quarto item desarrumaria o layout.
 2. **Localização no JSON-LD** (`Person`): `homeLocation` com um `Place` e um `PostalAddress` só com cidade, estado e país.
-3. **Mês e ano** nos cargos da TOTVS, do Banco Mercantil e do Olé, como o Itaú já tem (`<time datetime="2021-10">out 2021</time>`).
-4. **Verbos de autoria** conforme a [etapa 0](#etapa-0-confirmações-do-titular), inclusive no parágrafo "Sobre" / "About", e "Ministrou" no lugar de "Preparou" (Olé, em português).
-5. **[`llms.txt`](../llms.txt):** localização nos fatos principais; meses nos cargos; a seção "CV" e o parágrafo de abertura deixam de dizer que o currículo é a fonte mais detalhada ("the most detailed source", "with more detail on each role") e passam a apresentá-lo como um resumo de duas páginas.
-6. **Rotina de "Atualizar o conteúdo" do README:** `dateModified` no JSON-LD dos dois idiomas e `lastmod` no `sitemap.xml`.
-7. **Opcional:** a cidade na `meta description`.
+3. **Mês e ano** nos cargos da TOTVS, do Banco Mercantil e do Olé, como o Itaú já tem (`<time datetime="2021-10">out 2021</time>`), com os meses da [etapa 0](#etapa-0-confirmações-do-titular).
+4. **Verbos de autoria** conforme a etapa 0, inclusive no parágrafo "Sobre" / "About", e "Ministrou" no lugar de "Preparou" (Olé, em português).
+5. **AHMG em "Início de carreira":** a frase da etapa 0, num parágrafo abaixo do título do cargo (hoje os itens dessa lista só têm título).
+6. **[`llms.txt`](../llms.txt):** localização nos fatos principais; meses nos cargos; a AHMG no início de carreira; a seção "CV" e o parágrafo de abertura deixam de dizer que o currículo é a fonte mais detalhada ("the most detailed source", "with more detail on each role") e passam a apresentá-lo como um resumo de duas páginas.
+7. **Rotina de "Atualizar o conteúdo" do README:** `dateModified` no JSON-LD dos dois idiomas e `lastmod` no `sitemap.xml`.
+8. **Opcional:** a cidade na `meta description`.
 
 Ficam como estão: o topo (já sem o componente de SQL), as competências, os projetos, a formação e a seção de música.
 
@@ -182,7 +187,7 @@ Ficam como estão: o topo (já sem o componente de SQL), as competências, os pr
 - [README](../README.md), seção "Currículo": alvo de duas páginas, cargos em bullets e a nova estrutura do cabeçalho (`#` com o nome, parágrafo com nome completo e título, lista de contatos) na frase sobre o que o estilo do PDF pressupõe.
 - README, seção "`llms.txt`": tirar a afirmação de que os currículos "trazem o mesmo conteúdo com mais detalhes".
 - [`perfis.md`](perfis.md), seção "Fonte de verdade e padrão de texto": registrar as decisões que ficam valendo depois deste plano (currículo de duas páginas em primeira pessoa implícita e em bullets; componente de SQL só no cargo da TOTVS; sem métricas).
-- [`perfis.md`](perfis.md), seções dos portais: atualizar cada uma e o histórico, a cada portal editado.
+- [`perfis.md`](perfis.md), seções dos portais: atualizar cada uma e o histórico, a cada portal editado, e registrar o antes e o depois no arquivo do portal em [`social-history/`](social-history/).
 
 ## 4. Perfis nos portais
 
@@ -190,10 +195,10 @@ Os perfis já usam os textos do site (cargos em bullets, terceira pessoa), entã
 
 | Ordem | Portal | O que muda |
 | --- | --- | --- |
-| 1 | MyGreenhouse (EN) | Trocar o PDF antigo pelo novo `matheusneder-cv-en.pdf`. Alinhar "About you" (até 500 caracteres) ao novo resumo. Verbos de autoria nos cargos; conferir os meses dos quatro cargos recentes |
-| 2 | LinkedIn (PT e EN) | "Sobre": conferir se as primeiras linhas, que aparecem antes de "ver mais", trazem a especialização, os bancos e a nuvem; se não, reescrever só a abertura, sem o componente de SQL. Experiência: verbos de autoria e, se houver, descrição de CONAB e AHMG. Opcional: competências em destaque (não alteradas até agora) alinhadas às competências principais do currículo |
-| 3 | Glassdoor e Indeed (PT) | Resumo alinhado ao novo resumo. Verbos de autoria. Descrição de CONAB e AHMG, se houver, o que resolve dois dos "3 informações incompletas" |
-| 4 | Escavador (PT) | Verbos de autoria no texto corrido dos cinco cargos principais. Descrição real da AHMG no lugar da frase curta, se houver |
+| 1 | MyGreenhouse (EN) | Trocar o PDF antigo pelo novo `matheusneder-cv-en.pdf`. Alinhar "About you" (até 500 caracteres) ao novo resumo. Verbos de autoria nos cargos; descrição da AHMG; conferir os meses dos quatro cargos recentes |
+| 2 | LinkedIn (PT e EN) | "Sobre": conferir se as primeiras linhas, que aparecem antes de "ver mais", trazem a especialização, os bancos e a nuvem; se não, reescrever só a abertura, sem o componente de SQL. Experiência: verbos de autoria (no português, só o Itaú ainda diverge), "Ministrou" no Olé, descrição da AHMG e "Companhia Nacional de Abastecimento" na CONAB. Opcional: competências em destaque (não alteradas até agora) alinhadas às competências principais do currículo |
+| 3 | Glassdoor e Indeed (PT) | Resumo alinhado ao novo resumo. Verbos de autoria e "Ministrou" no Olé. Descrição da AHMG, o que resolve um dos "3 informações incompletas" (a CONAB continua sem descrição, por decisão do titular) |
+| 4 | Escavador (PT) | Verbos de autoria e "Ministrou" no texto corrido dos cinco cargos principais. Descrição da AHMG no lugar da frase curta |
 | | SoundCloud | Sem mudança: é o perfil de música |
 
 Os dois cargos autônomos continuam separados nos portais, onde cargos simultâneos são comuns; ficam juntos só no currículo e no site. Registrar isso como divergência conhecida em [`perfis.md`](perfis.md).
@@ -202,12 +207,21 @@ Os dois cargos autônomos continuam separados nos portais, onde cargos simultân
 
 ### Etapa 0: confirmações do titular
 
-Sem resposta, vale o padrão indicado.
+Concluída em 2026-12-17.
 
-1. O verbo de autoria de cada item da tabela de [autoria divergente](#autoria-divergente). Padrão: o mais conservador.
-2. Mês de início e de fim de TOTVS, Banco Mercantil e Olé: tirados do LinkedIn, onde já estão publicados; o titular só confirma.
-3. CONAB e AHMG: a principal tecnologia e a tarefa de cada cargo, numa frase. Padrão: só cargo e período.
-4. Itaú: se o vínculo foi de prestador de serviço (PJ ou consultoria), isso pode aparecer ao lado do cargo ("Contract" em inglês). Padrão: só as datas.
+| Item | Resposta |
+| --- | --- |
+| Verbos de autoria ([tabela](#autoria-divergente)) | O titular conduziu as quatro conquistas: vale o verbo forte em todos os lugares |
+| Períodos (lidos do LinkedIn e confirmados) | Olé Consignado / Santander: jun 2017 a abr 2021. Itaú Unibanco: abr 2021 a out 2021. Banco Mercantil: nov 2021 a set 2024. TOTVS: desde out 2024 |
+| Itaú e o rótulo "(Contract)" | Sem rótulo. Com os meses, não há sobreposição: o Itaú termina em outubro e o Mercantil começa em novembro de 2021 |
+| CONAB | Só cargo e período |
+| AHMG | Nova descrição, abaixo |
+
+AHMG / Hospital Vila da Serra (2007 a 2009), a partir do texto do titular ("Atuei na concepção, arquitetura e desenvolvimento de um sistema de gestão hospitalar na modalidade SaaS, utilizando tecnologias web e integrando nativamente os processos de troca eletrônica de informações com operadoras de saúde por meio de web services (padrão TISS/ANS)"). Rascunhos, a ajustar ao tamanho de cada lugar:
+
+- **Currículo em português:** Atuei na concepção, na arquitetura e no desenvolvimento de um sistema de gestão hospitalar oferecido como SaaS, com tecnologias web e troca eletrônica de informações com as operadoras de saúde por web services, no padrão TISS da ANS.
+- **Currículo em inglês:** Worked on the design, architecture and development of a SaaS hospital management system built with web technologies, with built-in electronic data exchange with health insurers through web services (TISS, the data exchange standard set by ANS, Brazil's health insurance regulator).
+- **Site e portais (terceira pessoa):** "Atuou na concepção..." e "He worked on the design...", com o mesmo conteúdo.
 
 ### Etapa 1: site e currículos, num pull request
 
@@ -218,7 +232,7 @@ Sem resposta, vale o padrão indicado.
 
 ### Etapa 2: portais
 
-Depois do deploy (o MyGreenhouse precisa do PDF novo), na ordem da seção 4, atualizando [`perfis.md`](perfis.md) a cada portal.
+Depois do deploy (o MyGreenhouse precisa do PDF novo), na ordem da seção 4, pelo Chrome com a sessão do titular. Antes de editar cada campo, copiar o texto atual; depois de salvar, conferir o resultado e registrar os dois no arquivo do portal em [`social-history/`](social-history/), além de atualizar [`perfis.md`](perfis.md).
 
 ### Etapa 3: fechamento
 
@@ -231,5 +245,5 @@ Depois do deploy (o MyGreenhouse precisa do PDF novo), na ordem da seção 4, at
 - Números e métricas (decisão do titular). Se aparecerem números publicáveis no futuro, entram primeiro no site.
 - O componente de SQL da TOTVS nos resumos (decisão do titular).
 - Currículo de uma página.
-- O rótulo "(Contract)" no Itaú sem confirmação.
+- O rótulo "(Contract)" no Itaú: os meses já mostram que não há sobreposição.
 - GitHub, Spotify e YouTube: ligados ao site, mas fora dos perfis mantidos.
