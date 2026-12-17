@@ -2,6 +2,7 @@
 """Sanity checks for the static site (no dependencies).
 
 - every local href/src/srcset reference in the HTML files resolves to a file
+- every <img> has a non-empty alt (Bing's Site Scan reports alt="" as missing)
 - llms.txt has its H1 and its links to the site resolve to pages and anchors
 - sitemap.xml is well-formed XML
 - CNAME contains exactly the expected custom domain
@@ -23,8 +24,11 @@ class Refs(HTMLParser):
     def __init__(self):
         super().__init__()
         self.refs = []
+        self.imgs_without_alt = []
 
     def handle_starttag(self, tag, attrs):
+        if tag == "img" and not (dict(attrs).get("alt") or "").strip():
+            self.imgs_without_alt.append(self.getpos()[0])
         for k, v in attrs:
             if not v:
                 continue
@@ -54,6 +58,8 @@ for page in sorted(ROOT.glob("**/*.html")):
             target = target / "index.html"
         if not target.exists():
             errors.append(f"{page.relative_to(ROOT)}: broken reference '{ref}'")
+    for line in parser.imgs_without_alt:
+        errors.append(f"{page.relative_to(ROOT)}:{line}: <img> without descriptive alt text")
 
 # llms.txt: starts with the H1 the llmstxt.org format requires, and every link
 # to this site points to an existing page and, when it has one, anchor.
