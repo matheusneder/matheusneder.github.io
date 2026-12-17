@@ -2,16 +2,18 @@
 
 Registro dos perfis mantidos em nome de Matheus Neder fora deste site: o que cada um contém, de onde vem o conteúdo e como atualizar.
 
-**Este arquivo deve ser atualizado sempre que um perfil for criado ou editado em qualquer portal.** Registre a mudança na seção do portal e no [histórico](#histórico).
+**Este arquivo deve ser atualizado sempre que um perfil for criado ou editado em qualquer portal.** Registre a mudança na seção do portal e no [histórico](#histórico). O texto de antes e o de depois de cada campo editado vai para o arquivo do portal em [`social-history/`](social-history/), para que a mudança possa ser desfeita: copie o texto anterior do portal **antes** de editar.
 
 > **O repositório é público.** Não registre aqui telefone, e-mail pessoal, candidaturas, pretensão salarial, preferências de vaga, visibilidade para recrutadores, empresas bloqueadas, dados de autoidentificação nem senhas. Registre apenas quais seções existem, de onde vem o conteúdo e como atualizar. A pasta `docs/` não é publicada no site (o workflow de deploy copia só os arquivos do site), mas fica visível no GitHub.
 
 ## Fonte de verdade e padrão de texto
 
 - O conteúdo profissional vem deste site: [`pt-br/index.html`](../pt-br/index.html) e [`en/index.html`](../en/index.html). Ao mudar o site, revise os perfis abaixo; ao mudar um perfil, verifique se o site também precisa mudar.
-- Os currículos em [`cv/`](../cv/) (`matheusneder-cv-pt.md` e `matheusneder-cv-en.md`, publicados em `/cv/` junto com os PDFs gerados no deploy) fazem parte do mesmo conjunto. **Ao ajustar informações do site ou de qualquer perfil documentado aqui, leia também os dois arquivos e atualize-os**, nos dois idiomas. Eles mantêm o estilo próprio (primeira pessoa) e não trazem estado civil nem idade (veja [Currículo](../README.md#currículo-cv) no README).
+- Os currículos em [`cv/`](../cv/) (`matheusneder-cv-pt.md` e `matheusneder-cv-en.md`, publicados em `/cv/` junto com os PDFs gerados no deploy) fazem parte do mesmo conjunto. **Ao ajustar informações do site ou de qualquer perfil documentado aqui, leia também os dois arquivos e atualize-os**, nos dois idiomas. Eles mantêm o estilo próprio (primeira pessoa implícita, com o verbo no início, em até duas páginas) e não trazem estado civil nem idade (veja [Currículo](../README.md#currículo-cv) no README).
 - Textos em **terceira pessoa** ("Matheus..."), linguagem simples, humanizada e profissional, como no site.
 - Sem travessão (—); use vírgula, dois-pontos ou parênteses.
+- Sem métricas: nenhum número de resultado (percentuais, volumes, prazos) que o titular não tenha fornecido. O texto descreve o trabalho de forma direta, sem expressões vagas.
+- O componente de SQL da TOTVS aparece só no cargo da TOTVS, nunca em resumos (Sobre, About you, resumo do currículo).
 - Quando o portal tem versões em português e inglês, as duas devem dizer a mesma coisa.
 
 ## Resumo
@@ -143,16 +145,16 @@ Perfil público em português. Quase todo o conteúdo (formação, formação co
 
 | Seção | Conteúdo | Origem |
 | --- | --- | --- |
-| Histórico profissional | 10 cargos: os 9 do currículo (TOTVS, Banco Mercantil, Itaú Unibanco, Banco Olé Consignado / Santander Brasil, WebAula, CONAB, AHMG / Hospital Vila da Serra, Programador e Administrador de Sistemas, os dois últimos como "Autônomo") e a monitoria na PUC Minas (2009 a 2010), vinda do Lattes. Os 5 principais usam os textos do site em texto corrido, terminando com uma linha de tecnologias; os dois autônomos usam o texto do currículo reescrito em 3ª pessoa | Seção "Experiência" do site e currículos |
+| Histórico profissional | 10 cargos: os 9 do site e dos currículos (TOTVS, Banco Mercantil, Itaú Unibanco, Banco Olé Consignado / Santander Brasil, WebAula, CONAB, AHMG / Hospital Vila da Serra, Programador e Administrador de Sistemas, os dois últimos como "Autônomo") e a monitoria na PUC Minas (2009 a 2010), vinda do Lattes. Os 5 principais usam os textos do site em texto corrido, terminando com uma linha de tecnologias; os dois autônomos usam o texto do currículo reescrito em 3ª pessoa | Seção "Experiência" do site e currículos |
 | Cabeçalho ("Engenheiro da Computação", Belo Horizonte), serviços e seções importadas do Lattes | Não alterados | Lattes |
 
 Detalhes do histórico:
 
 - **WebAula:** mantém o nome da empresa vindo do Lattes ("Webaula Produtos e Serviços para Educação S.A.", com link para a página da empresa no Escavador); a descrição cita "atual UOL Edtech".
 - **CONAB:** recebeu o cargo "Estagiário" e manteve a descrição do Lattes ("Vínculo: Bolsista, Enquadramento Funcional: Estagiário, Carga horária: 20").
-- **AHMG:** o site e os currículos não têm texto para este cargo, mas a descrição é obrigatória. Foi usada uma frase curta, sem informação nova.
+- **AHMG:** quando o perfil foi preenchido, o site e os currículos não tinham texto para este cargo, e a descrição é obrigatória. Foi usada uma frase curta, sem informação nova. Desde 2026-12-17 o site e os currículos descrevem o cargo; ao revisar o portal, use esse texto.
 - **Itaú Unibanco:** o portal só aceita ano, então o período aparece como "2021 - 2021"; a descrição diz "de abril a outubro de 2021".
-- **Programador e Administrador de Sistemas:** o site junta os dois num item só ("Programador e administrador de sistemas"); aqui ficam separados, como nos currículos e nos outros portais.
+- **Programador e Administrador de Sistemas:** o site e os currículos juntam os dois num item só ("Programador e administrador de sistemas"); aqui ficam separados, como nos outros portais.
 
 ### Como atualizar
 

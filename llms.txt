@@ -1,22 +1,23 @@
 # Matheus Neder
 
-> Personal and professional site of Matheus Neder (full name Matheus Villela Neder Issa), a computer engineer with more than 20 years of experience in software development, solutions architecture and cloud. He is a Software Engineering Specialist at TOTVS (TOTVS Cloud) and previously designed mainframe-to-cloud architectures at Brazilian banks. The site is his portfolio and an extension of his CV, in English and Brazilian Portuguese.
+> Personal and professional site of Matheus Neder (full name Matheus Villela Neder Issa), a computer engineer based in Belo Horizonte, Brazil, with more than 20 years of experience in software development, solutions architecture and cloud. He is a Software Engineering Specialist at TOTVS (TOTVS Cloud) and previously designed mainframe-to-cloud architectures at Brazilian banks. The site is his portfolio and an extension of his CV, in English and Brazilian Portuguese.
 
-The site has one page per language, with the same content in the same order: `/en/` (English) and `/pt-br/` (Brazilian Portuguese). Each page is a single HTML document whose sections are reachable by anchors. The root URL `/` only redirects to one of the two languages. There are no Markdown versions of the pages, but his CV is available in Markdown in both languages (see "CV" below), with more detail on each role. The facts below summarize the pages. If the facts or the CVs differ from the pages, the pages are authoritative.
+The site has one page per language, with the same content in the same order: `/en/` (English) and `/pt-br/` (Brazilian Portuguese). Each page is a single HTML document whose sections are reachable by anchors. The root URL `/` only redirects to one of the two languages. There are no Markdown versions of the pages, but his two-page CV is available in Markdown in both languages (see "CV" below). The facts below summarize the pages. If the facts or the CVs differ from the pages, the pages are authoritative.
 
 "Matheus Neder" and "Matheus Villela Neder Issa" are the same person. The site describes him in the third person; the CVs are written in the first person.
 
 ### Key facts
 
-- Current role: Software Engineering Specialist at TOTVS, in TOTVS Cloud, since 2024. He designed and built a component that uses AI to interpret and rewrite SQL at runtime, so applications built for Microsoft SQL Server also run on Oracle Database and PostgreSQL. He also supports TOTVS Cloud operations (availability, performance, incidents).
-- Previous roles: Senior Solutions Architect at Banco Mercantil (2021 to 2024) and at Itaú Unibanco (April to October 2021); Solutions Architect leading the architecture team at Banco Olé Consignado, a Santander Brasil subsidiary (2017 to 2021); Software Developer at WebAula, now UOL Edtech (2013 to 2017).
-- Early career: intern at CONAB, the Brazilian National Supply Company (2012 to 2013); software developer at AHMG / Hospital Vila da Serra (2007 to 2009); freelance web developer and Linux systems administrator (2003 to 2009).
+- Current role: Software Engineering Specialist at TOTVS, in TOTVS Cloud, since October 2024. He designed and built a component that uses AI to interpret and rewrite SQL at runtime, so applications built for Microsoft SQL Server also run on Oracle Database and PostgreSQL. He also supports TOTVS Cloud operations (availability, performance, incidents).
+- Previous roles: Senior Solutions Architect at Banco Mercantil (November 2021 to September 2024), where he defined the architectures for moving mainframe systems to the public cloud, and at Itaú Unibanco (April to October 2021), where he redesigned the architecture of the credit offering process; Solutions Architect leading the architecture team at Banco Olé Consignado, a Santander Brasil subsidiary (June 2017 to April 2021); Software Developer at WebAula, now UOL Edtech (2013 to 2017).
+- Early career: intern at CONAB, the Brazilian National Supply Company (2012 to 2013); software developer at AHMG / Hospital Vila da Serra (2007 to 2009), working on a SaaS hospital management system that exchanged data with health insurers through web services (TISS standard); freelance web developer and Linux systems administrator (2003 to 2009).
 - Main areas: solutions architecture and legacy modernization (mainframe to cloud); distributed and event-driven systems; cloud (AWS, GCP, Azure), Kubernetes and infrastructure as code; AI applied to software engineering; engineering practices (DDD, TDD and spec-driven development, SDD).
 - Technologies: C# / .NET, Java, Go, C / C++, Python, JavaScript; Apache Kafka, RabbitMQ, OpenTelemetry; Kubernetes, Docker, Terraform; SQL Server, PostgreSQL, Oracle, MySQL, Elasticsearch, Apache Solr; AI coding tools such as Claude Code, Codex, Antigravity, JetBrains Junie and Spec-kit.
 - Education: Bachelor's degree in Computer Engineering, Pontifical Catholic University of Minas Gerais (PUC Minas), Brazil, 2008 to 2020.
 - Awards: ACM ICPC, Brazilian National Finals (2009); Academic Excellence Award in Computer Engineering, PUC Minas (2008 and 2011).
 - Languages: Portuguese (native); English (advanced reading and writing, intermediate speaking).
 - Outside work: he plays guitar and recorded 1970s-influenced rock with English singer Johnny Gray as Neder & Gray, released on Spotify under the artist name Matheus Neder. He volunteered as a teacher of basic computer classes at PUC Minas.
+- Location: Belo Horizonte, Minas Gerais, Brazil.
 - Contact: matheusneder@gmail.com, or the LinkedIn and GitHub profiles listed below.
 
 ## Site pages
@@ -26,9 +27,9 @@ The site has one page per language, with the same content in the same order: `/e
 
 ## CV
 
-His CV in Markdown, the most detailed source for questions about his career. PDF versions are at the same addresses, with `.pdf` instead of `.md`.
+His CV in Markdown: a two-page summary of his career, with each recent role in bullet points. The pages above give more context. PDF versions are at the same addresses, with `.pdf` instead of `.md`.
 
-- [CV in English](https://matheusneder.com/cv/matheusneder-cv-en.md): Contact details, professional summary, each role in detail, education, awards, research, training, talks, spoken languages, technologies and open-source contributions.
+- [CV in English](https://matheusneder.com/cv/matheusneder-cv-en.md): Contact details and location, summary, core skills, recent roles, early career, education and awards, open-source contributions and talks, and spoken languages.
 - [CV in Brazilian Portuguese](https://matheusneder.com/cv/matheusneder-cv-pt.md): The same CV in Portuguese.
 
 ## Sections of the English page

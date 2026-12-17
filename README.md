@@ -18,6 +18,7 @@ O site é **100% estático**: HTML5 semântico, CSS e JavaScript puro. Não há 
 ├── llms.txt              Resumo do site e mapa de links para LLMs (padrão llmstxt.org), inclui os currículos
 ├── 98883a62….txt         Chave do IndexNow (veja IndexNow)
 ├── docs/perfis.md        Perfis mantidos em outros portais (não publicado no site)
+├── docs/social-history/  Antes e depois de cada edição nesses perfis, um arquivo por portal
 ├── cv/                   Currículos em Markdown (pt e en), publicados com os PDFs em /cv/
 ├── scripts/              check_site.py (validação), build_cv.py (PDFs e listagem de /cv/) e indexnow.py (aviso aos buscadores)
 └── assets/
@@ -128,13 +129,15 @@ Ao alterar conteúdo, revise também:
 
 ### Perfis em outros portais
 
-Os perfis mantidos em outros portais (LinkedIn, MyGreenhouse, Glassdoor e Indeed) seguem o conteúdo do site. O registro do que cada um contém e de como atualizá-lo fica em [`docs/perfis.md`](docs/perfis.md); ao mudar o conteúdo do site, revise esses perfis e atualize o registro.
+Os perfis mantidos em outros portais (LinkedIn, MyGreenhouse, Glassdoor e Indeed) seguem o conteúdo do site. O registro do que cada um contém e de como atualizá-lo fica em [`docs/perfis.md`](docs/perfis.md); ao mudar o conteúdo do site, revise esses perfis e atualize o registro. O texto de antes e o de depois de cada edição fica em [`docs/social-history/`](docs/social-history/), um arquivo por portal, para que qualquer mudança possa ser desfeita.
 
 ### Currículo (`/cv/`)
 
 Os currículos ficam em [`cv/`](cv/), em Markdown, um por idioma: `matheusneder-cv-pt.md` e `matheusneder-cv-en.md`. Eles são a fonte única; os PDFs não ficam no repositório, são gerados no deploy.
 
 Como o repositório e a pasta `/cv/` são públicos, os currículos não trazem estado civil nem idade (o telefone está incluído). Ao atualizá-los a partir de outra versão, mantenha esses dados de fora.
+
+Cada currículo cabe em **duas páginas A4**: resumo, competências (com os idiomas), os cinco cargos mais recentes em tópicos que começam pelo verbo (primeira pessoa implícita, sem "eu" nem "I"), o início de carreira com uma linha por cargo, formação e prêmios, e código aberto e palestras. Ao acrescentar conteúdo, gere os PDFs e confira que continuam com duas páginas.
 
 No workflow, `scripts/build_cv.py` monta a pasta `_site/cv/` com:
 
@@ -144,7 +147,7 @@ No workflow, `scripts/build_cv.py` monta a pasta `_site/cv/` com:
 
 O resultado fica em `https://matheusneder.com/cv/`. **As páginas do site não têm links para essa pasta**, que também não está no `sitemap.xml`: o endereço é para ser enviado diretamente. A exceção é o [`llms.txt`](#llmstxt), que aponta para os dois arquivos Markdown para que LLMs e agentes os encontrem (e, com eles, o telefone). Em pull requests, os arquivos gerados podem ser baixados no artefato `cv` da execução do workflow.
 
-O estilo do PDF pressupõe a estrutura atual dos arquivos: `#` com o nome, seguido da lista de contatos; `##` para as seções; `###` para cada cargo, seguido de uma linha em negrito com empresa e período.
+O estilo do PDF pressupõe a estrutura atual dos arquivos: `#` com o nome, seguido de dois parágrafos (o nome completo e a linha com cargo e cidade) e da lista de contatos; `##` para as seções; `###` para cada cargo, seguido de uma linha em negrito com empresa e período.
 
 Para gerar localmente (Python 3 e Chrome, Chromium ou Edge; a variável de ambiente `CHROME` aponta outro executável):
 
@@ -165,7 +168,7 @@ O arquivo [`llms.txt`](llms.txt), na raiz, segue a proposta [llms.txt](https://l
 - Os fatos resumem `en/index.html`; ao mudar o conteúdo do site, atualize também o `llms.txt`. Mantenha o padrão de texto do site (terceira pessoa, sem travessão) e nenhum dado que as páginas não publiquem: o telefone, por exemplo, só aparece nos currículos para os quais o arquivo aponta.
 - As páginas apontam para ele com `<link rel="describedby">`, a forma de descoberta da proposta.
 - O `scripts/check_site.py` confere o H1 e se cada link para o próprio site leva a uma página e âncora existentes.
-- Não há versões Markdown das páginas (`index.md`), que a proposta recomenda mas não exige. No lugar delas, o arquivo aponta para os currículos em Markdown de `/cv/` (veja [Currículo](#currículo-cv)), que trazem o mesmo conteúdo com mais detalhes; se os nomes dos arquivos mudarem, atualize os links.
+- Não há versões Markdown das páginas (`index.md`), que a proposta recomenda mas não exige. No lugar delas, o arquivo aponta para os currículos em Markdown de `/cv/` (veja [Currículo](#currículo-cv)), que resumem a carreira em duas páginas; se os nomes dos arquivos mudarem, atualize os links.
 
 ## Identidade visual
 
