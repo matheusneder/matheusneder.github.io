@@ -6,4 +6,147 @@ Edições mais recentes no topo. As edições de 2026-11-25 e 2026-11-26 estão 
 
 <!-- Novas entradas logo abaixo desta linha. -->
 
-Nenhuma edição registrada aqui ainda.
+## 2026-12-17: Currículo novo, resumo e verbos de autoria
+
+- **Motivo:** etapa 2 do plano de ajustes do currículo (alinhar o portal ao site e ao currículo de duas páginas).
+- **Campos:** About you; Employment (Banco Mercantil, Itaú Unibanco e AHMG / Hospital Vila da Serra); Resume; Education (alterada pelo próprio portal).
+
+### About you
+
+**Estado anterior**
+
+```text
+Matheus Neder is a computer engineer with more than 20 years of experience building software and designing system architectures. His work ranges from modernizing legacy systems at major banks to developing solutions that apply artificial intelligence to software engineering. His main areas are solutions architecture, distributed and event-driven systems, cloud (AWS, GCP, Azure) and Kubernetes. He has led technical teams and mentored developers.
+```
+
+**O que mudou:** alinhado ao novo resumo do currículo, com os bancos e a migração de mainframe no começo (480 de 500 caracteres).
+
+**Estado final**
+
+```text
+Matheus Neder is a computer engineer with 20+ years in software development and solutions architecture, much of it at Brazilian banks: Itaú Unibanco, Santander (Olé Consignado) and Banco Mercantil. He designed architectures to move mainframe systems to the public cloud in stages, without interrupting services. He works with distributed and event-driven systems, Kubernetes, Kafka, AWS and GCP, and has led and mentored teams. Now at TOTVS, he applies AI to software engineering.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
+### Employment: Senior Solutions Architect, Banco Mercantil
+
+**Estado anterior**
+
+```text
+At Banco Mercantil, Matheus defined the architectures for moving the bank's mainframe systems to public cloud. The migration had to happen gradually, with old and new applications running side by side, while meeting banking regulations and keeping services available.
+
+• Designed hybrid architectures so mainframe and cloud applications could coexist during the transition.
+• Helped adopt open-source technologies to avoid dependence on a single vendor.
+• Defined guidelines for cloud-native applications that could run on different providers. The bank adopted AWS and GCP during the transition.
+• Worked on integration between legacy and new systems, with attention to failure handling and loose coupling.
+• Advised business and development teams on architecture decisions to support the bank's goals.
+
+Technologies and practices: infrastructure as code, Kubernetes, OpenTelemetry, CDC, Kafka, AWS and GCP.
+```
+
+**O que mudou:** "Helped adopt" virou "Adopted".
+
+**Estado final**
+
+```text
+At Banco Mercantil, Matheus defined the architectures for moving the bank's mainframe systems to public cloud. The migration had to happen gradually, with old and new applications running side by side, while meeting banking regulations and keeping services available.
+
+• Designed hybrid architectures so mainframe and cloud applications could coexist during the transition.
+• Adopted open-source technologies to avoid dependence on a single vendor.
+• Defined guidelines for cloud-native applications that could run on different providers. The bank adopted AWS and GCP during the transition.
+• Worked on integration between legacy and new systems, with attention to failure handling and loose coupling.
+• Advised business and development teams on architecture decisions to support the bank's goals.
+
+Technologies and practices: infrastructure as code, Kubernetes, OpenTelemetry, CDC, Kafka, AWS and GCP.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
+### Employment: Senior Solutions Architect, Itaú Unibanco
+
+**Estado anterior**
+
+```text
+At Itaú Unibanco, Matheus worked remotely on the Solutions Architecture team as the bank reorganized around business lines and gave teams more say in architecture decisions.
+
+• Worked on redesigning the architecture of the credit offering process, as part of the bank's initiative to replace mainframe systems with microservices designed to scale on AWS.
+• Worked with other teams to meet the bank's requirements for scalability, security and governance.
+
+Technologies and topics: AWS, microservices, enterprise architecture and mainframe modernization.
+```
+
+**O que mudou:** "Worked on redesigning" virou "Redesigned".
+
+**Estado final**
+
+```text
+At Itaú Unibanco, Matheus worked remotely on the Solutions Architecture team as the bank reorganized around business lines and gave teams more say in architecture decisions.
+
+• Redesigned the architecture of the credit offering process, as part of the bank's initiative to replace mainframe systems with microservices designed to scale on AWS.
+• Worked with other teams to meet the bank's requirements for scalability, security and governance.
+
+Technologies and topics: AWS, microservices, enterprise architecture and mainframe modernization.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
+### Employment: Software Developer, AHMG / Hospital Vila da Serra
+
+**Estado anterior**
+
+```text
+(sem descrição)
+```
+
+**O que mudou:** o cargo ganhou a descrição definida pelo titular.
+
+**Estado final**
+
+```text
+Matheus worked on the design, architecture and development of a SaaS hospital management system built with web technologies, with built-in electronic data exchange with health insurers through web services (TISS, the data exchange standard set by ANS, Brazil's health insurance regulator).
+```
+
+**Para desfazer:** apagar o texto do campo Summary.
+
+### Resume
+
+**Estado anterior**
+
+```text
+matheusneder-cv-en.pdf (versão anterior ao currículo de duas páginas; conteúdo não conferido)
+```
+
+**O que mudou:** trocado pelo PDF de duas páginas, gerado do commit 3581ffd.
+
+**Estado final**
+
+```text
+matheusneder-cv-en.pdf (duas páginas)
+```
+
+**Para desfazer:** gerar o PDF a partir de uma versão anterior de `cv/matheusneder-cv-en.md` (por exemplo, a do commit c2d2abb) com `scripts/build_cv.py` e enviar de novo, com o cuidado abaixo.
+
+### Education
+
+**Estado anterior**
+
+```text
+Other, Computer Engineering
+PUC Minas, 2008 - 2020
+```
+
+**O que mudou:** o grau foi alterado pelo preenchimento automático do portal ao receber o PDF. Ficou assim porque é o grau correto.
+
+**Estado final**
+
+```text
+Bachelor's Degree, Computer Engineering
+PUC Minas, 2008 - 2020
+```
+
+**Para desfazer:** escolher "Other" no campo do grau.
+
+### Efeito do envio do PDF
+
+Ao receber um currículo, o portal aplica os dados lidos do arquivo sem esperar o botão "Save". Desta vez, além do grau da formação, trocou o sobrenome em Contact info por "Neder"; ele foi devolvido ao valor anterior ("Villela Neder Issa"). Os cargos, o About you, as competências e as preferências não mudaram.

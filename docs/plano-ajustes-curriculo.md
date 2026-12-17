@@ -4,7 +4,7 @@ Plano para revisar o currículo ([`cv/`](../cv/), em português e inglês), o si
 
 - **Data:** 2026-12-17.
 - **Base:** avaliação do PDF em inglês feita por uma ferramenta de IA de revisão de currículos (o relatório não fica no repositório), somada à leitura dos dois currículos, das duas páginas do site, do [`llms.txt`](../llms.txt) e de [`perfis.md`](perfis.md).
-- **Situação:** etapa 0 (confirmações) concluída em 2026-12-17; etapa 1 (site e currículos) em pull request em 2026-12-17; etapas 2 e 3 pendentes. Ao concluir, registrar o resultado em [`perfis.md`](perfis.md) e no [README](../README.md) e apagar este arquivo.
+- **Situação:** etapa 0 (confirmações) concluída em 2026-12-17; etapa 1 (site e currículos) publicada em 2026-12-17 ([#12](https://github.com/matheusneder/matheusneder.github.io/pull/12)); etapa 2 (portais) concluída em 2026-12-17; etapa 3 pendente. Ao concluir, registrar o resultado em [`perfis.md`](perfis.md) e no [README](../README.md) e apagar este arquivo.
 
 > O repositório é público: valem aqui as mesmas restrições de [`perfis.md`](perfis.md) (sem telefone, e-mail, candidaturas, preferências de vaga e afins).
 
@@ -231,6 +231,8 @@ AHMG / Hospital Vila da Serra (2007 a 2009), a partir do texto do titular ("Atue
 4. Verificação: `scripts/check_site.py` sem erros; os dois PDFs do artefato `cv` do workflow com duas páginas cada; texto copiado do PDF na ordem certa (é o que um ATS lê); leitura lado a lado do português e do inglês.
 
 ### Etapa 2: portais
+
+Concluída em 2026-12-17, nos quatro portais. O MyGreenhouse já tinha um arquivo chamado `matheusneder-cv-en.pdf`, e não o PDF em português citado nas constatações; foi substituído pelo novo. As competências em destaque do LinkedIn (item opcional) não foram alteradas.
 
 Depois do deploy (o MyGreenhouse precisa do PDF novo), na ordem da seção 4, pelo Chrome com a sessão do titular. Antes de editar cada campo, copiar o texto atual; depois de salvar, conferir o resultado e registrar os dois no arquivo do portal em [`social-history/`](social-history/), além de atualizar [`perfis.md`](perfis.md).
 
