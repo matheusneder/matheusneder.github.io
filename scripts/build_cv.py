@@ -74,9 +74,11 @@ html { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 body { margin: 0; color: var(--text); font: 9.5pt/1.45 "Inter", system-ui, sans-serif; }
 h1, h2, h3 { font-family: "Manrope", "Inter", sans-serif; line-height: 1.2; break-after: avoid; }
 h1 { margin: 0 0 3pt; font-size: 22pt; font-weight: 800; color: var(--accent); letter-spacing: -0.01em; }
-h1 + p { margin: 0 0 5pt; color: var(--muted); }
-h1 + ul, h1 + p + ul { display: flex; flex-wrap: wrap; gap: 1pt 14pt; margin: 0; padding: 0; list-style: none; }
-h1 + ul li, h1 + p + ul li { margin: 0; }
+/* Under the name: full name (muted), then title and city, then the contacts. */
+h1 + p { margin: 0 0 2pt; color: var(--muted); }
+h1 + p + p { margin: 0 0 5pt; font-weight: 600; }
+h1 + ul, h1 + p + ul, h1 + p + p + ul { display: flex; flex-wrap: wrap; gap: 1pt 14pt; margin: 0; padding: 0; list-style: none; }
+h1 + ul li, h1 + p + ul li, h1 + p + p + ul li { margin: 0; }
 h2 { margin: 14pt 0 6pt; padding-bottom: 3pt; border-bottom: 1.2pt solid var(--accent);
      font-size: 11pt; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; }
 h3 { margin: 10pt 0 1pt; font-size: 10.5pt; font-weight: 700; }
