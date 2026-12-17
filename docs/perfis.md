@@ -20,11 +20,11 @@ Registro dos perfis mantidos em nome de Matheus Neder fora deste site: o que cad
 
 | Portal | Endereço | Idiomas | Última atualização |
 | --- | --- | --- | --- |
-| LinkedIn | https://www.linkedin.com/in/matheus-neder-66b16a16/ | Português (perfil principal) e inglês (perfil secundário) | 2026-11-26 |
-| MyGreenhouse | https://my.greenhouse.io/profile | Inglês | 2026-11-26 |
-| Glassdoor | https://www.glassdoor.com.br/member/profile | Português | 2026-11-26 |
-| Indeed | https://profile.indeed.com/ | Português | 2026-11-26 |
-| Escavador | https://matheusneder.escavador.com/ | Português | 2026-12-01 |
+| LinkedIn | https://www.linkedin.com/in/matheus-neder-66b16a16/ | Português (perfil principal) e inglês (perfil secundário) | 2026-12-17 |
+| MyGreenhouse | https://my.greenhouse.io/profile | Inglês | 2026-12-17 |
+| Glassdoor | https://www.glassdoor.com.br/member/profile | Português | 2026-12-17 |
+| Indeed | https://profile.indeed.com/ | Português | 2026-12-17 |
+| Escavador | https://matheusneder.escavador.com/ | Português | 2026-12-17 |
 | SoundCloud | (endereço a registrar) | Inglês | 2026-11-28 |
 
 Glassdoor e Indeed são da mesma empresa e compartilham o perfil: o que é editado em um aparece no outro (veja [Glassdoor e Indeed](#glassdoor-e-indeed)).
@@ -36,8 +36,8 @@ Glassdoor e Indeed são da mesma empresa e compartilham o perfil: o que é edita
 | Seção | Conteúdo | Idiomas | Origem |
 | --- | --- | --- | --- |
 | Título (headline) | PT: "Especialista em Arquitetura e Engenharia de Software"; EN: "Software Engineering and Architecture Specialist" | PT e EN | Mantido como estava (a ordem em PT difere do site) |
-| Sobre | Apresentação, trajetória, decisões de arquitetura, principais áreas e tecnologias. Sem parágrafo específico sobre a TOTVS | PT e EN | Hero, "Sobre" e "Principais áreas" do site |
-| Experiência | 11 cargos, do Editor de Vídeo (2001) à TOTVS (atual). Os 5 principais usam os textos do site, com uma linha de tecnologias; os antigos foram reescritos em 3ª pessoa preservando os fatos | PT e EN | Seção "Experiência" do site e textos anteriores do LinkedIn |
+| Sobre | Apresentação (especialização, bancos e migração para a nuvem nas primeiras linhas), trajetória, decisões de arquitetura, principais áreas e tecnologias. Sem parágrafo específico sobre a TOTVS | PT e EN | Hero, "Sobre" e "Principais áreas" do site |
+| Experiência | 11 cargos, do Editor de Vídeo (2001) à TOTVS (atual). Os 5 principais usam os textos do site, com uma linha de tecnologias; os antigos foram reescritos em 3ª pessoa preservando os fatos. Só a CONAB não tem descrição, por decisão do titular | PT e EN | Seção "Experiência" do site e textos anteriores do LinkedIn |
 | Projetos | 3 antigos da webAula + Kubernetes/Fluentd (jan/2020), documentação do Kubernetes (set/2018), Prism (mai/2017) e palestra Docker e Kubernetes (2018), com link do GitHub na descrição | Só PT (o LinkedIn não traduz esta seção) | Seção "Projetos" do site; datas dos PRs vindas do GitHub |
 | Reconhecimentos e prêmios | Destaque Acadêmico (2008 e 2011) e ACM ICPC, Fase Final Brasileira (2009, sem mês: o LinkedIn exibe "jan. de 2009") | Só PT | Seção "Formação" do site |
 | Voluntariado | Teacher, PUC Minas, 2013 até hoje, causa Educação | Texto em inglês, também no perfil principal (o LinkedIn não traduz esta seção) | Fonte da seção "Voluntariado" do site |
@@ -50,11 +50,11 @@ Cargos em "Experiência" com só o ano (sem mês): webAula, CONAB, PUC Minas (pe
 
 1. Abra o perfil no Chrome com a sessão do titular. As edições são feitas pelos formulários do próprio LinkedIn.
 2. **Antes de salvar qualquer formulário, confirme que "Notificar a rede" está desativado.**
-3. Versão em inglês: abra o formulário com `?language=en&country=US`, por exemplo `.../edit/forms/summary/new/?language=en&country=US` (Sobre) ou `.../edit/forms/position/<id>/?language=en&country=US` (cargo). Só título, Sobre e cargos têm versão em inglês; projetos, prêmios e as demais seções não.
+3. Versão em inglês: abra o formulário com `?language=en&country=US`, por exemplo `.../edit/forms/summary/new/?language=en&country=US` (Sobre) ou `.../details/experience/edit/forms/<id>/?language=en&country=US` (cargo). Só título, Sobre e cargos têm versão em inglês; projetos, prêmios e as demais seções não.
 4. Cuidados conhecidos:
-   - **Cargos com só o ano:** ao salvar o formulário (em PT ou EN), o LinkedIn preenche o mês com o mês atual. Depois de salvar, reabra o cargo no formulário em português, volte "Mês de início" e "Mês de término" para "Month" e salve de novo.
+   - **Cargos com só o ano:** o formulário em português abre com o mês atual preenchido, e salvar a versão em inglês também grava o mês atual. Salve primeiro o inglês e por último o português, voltando "Mês de início" e "Mês de término" para "Month" antes de salvar.
    - **Cargo novo:** o formulário vem com "Trabalho aqui atualmente" marcado e, no fim, "Atualizar título do perfil" apontando para o novo cargo. Desmarque o primeiro se o cargo não for atual, não marque "Encerrar cargo atual" e mantenha o título atual.
-   - **Formulários em inglês:** a digitação às vezes perde caracteres. Confira o texto salvo.
+   - **Formulários em inglês:** a digitação às vezes perde caracteres. Confira o texto salvo. O formulário de cargo em inglês só tem cargo, empresa e descrição (sem datas nem "Notificar a rede"); enquanto a descrição em inglês não é preenchida, ele mostra a do português.
    - **Formação acadêmica:** ao salvar, o LinkedIn sugere compartilhar a atualização e depois conectar com pessoas da instituição. Clique em "Ignorar" e em "Pular". Diferente dos cargos, a formação com só o ano continua sem mês depois de salva.
 5. Confira o resultado em `/details/experience/` (PT) e `/details/experience/?locale=en-US` (EN).
 
@@ -63,6 +63,7 @@ Cargos em "Experiência" com só o ano (sem mês): webAula, CONAB, PUC Minas (pe
 - Voluntariado aparece como atual no LinkedIn; o site o descreve no passado.
 - O cargo "Undergraduate Research Assistant" (PUC Minas) está em inglês também no perfil em português.
 - O título em PT está em ordem diferente do site ("Arquitetura e Engenharia" no LinkedIn, "Engenharia e Arquitetura" no site).
+- "Programador" e "Sysadmin" (autônomo, 2003 a 2009) são dois cargos aqui e nos outros portais; o site e os currículos juntam os dois num item só.
 
 ## MyGreenhouse
 
@@ -71,10 +72,10 @@ Cargos em "Experiência" com só o ano (sem mês): webAula, CONAB, PUC Minas (pe
 | Seção | Conteúdo | Origem |
 | --- | --- | --- |
 | About you | Resumo em 3ª pessoa (até 500 caracteres) | Hero e "Sobre" do site |
-| Employment | 11 cargos, espelhando a versão em inglês do LinkedIn, com resumo em cada um (exceto CONAB e AHMG, que não têm descrição) | LinkedIn (EN) e site |
-| Education | Bachelor's Degree em Computer Engineering (PUC Minas, 2008 a 2020); Lean Six Sigma Yellow Belt (THOTH Consultoria, 2019); Students to Business Program (Microsoft Innovation Center, 2009) | Site e LinkedIn |
+| Employment | 11 cargos, espelhando a versão em inglês do LinkedIn, com resumo em cada um (exceto a CONAB, sem descrição por decisão do titular) | LinkedIn (EN) e site |
+| Education | Bachelor's Degree em Computer Engineering (PUC Minas, 2008 a 2020). Lean Six Sigma Yellow Belt e Students to Business Program, cadastrados em 2026-11-25, não apareciam mais em 2026-12-17, antes das edições desse dia (causa não verificada) | Site e LinkedIn |
 | Skills | 25 competências (limite do portal): arquitetura de software e de soluções, microsserviços, sistemas distribuídos, arquitetura orientada a eventos, modernização de legados, DDD, TDD, Apache Kafka, OpenTelemetry, AWS, GCP, Azure, Kubernetes, Terraform, C#, .NET, Java, Go, Python, SQL Server, PostgreSQL, Oracle Database, Linux e IA aplicada à engenharia de software | Seção "Competências" do site |
-| Resume | PDF antigo em português, anterior a estas atualizações | Enviado pelo titular |
+| Resume | `matheusneder-cv-en.pdf`, o currículo em inglês de duas páginas | [`cv/matheusneder-cv-en.md`](../cv/matheusneder-cv-en.md) |
 | Contact info | Nome, telefone e localização (valores não registrados aqui) | Titular |
 | Online profiles | LinkedIn, GitHub e este site | Links do site |
 | Work preferences | Preenchidas com o titular (valores não registrados aqui) | Titular e LinkedIn |
@@ -91,6 +92,7 @@ Candidaturas ficam no próprio portal e não são registradas aqui. O MyGreenhou
    - "About you" aceita até 500 caracteres; o resumo de cada cargo, até 10.000.
    - "Skills" aceita no máximo 25 itens.
    - Mês de início e de fim são obrigatórios em cada cargo.
+   - **Enviar um PDF em "Resume" preenche o perfil na hora, sem clicar em "Save":** em 2026-12-17 mudou o sobrenome em "Contact info" e o grau em "Education". Depois do envio, confira o perfil inteiro.
    - Campos de seleção (mês, grau, escola, disciplina, local): digite e pressione Enter. Escola e disciplina aceitam valores que não estão na lista ("Create ...").
 3. Recarregue a página e confira cada seção.
 
@@ -104,7 +106,7 @@ O Glassdoor guarda o cabeçalho do perfil, habilidades, certificações e prefer
 | --- | --- | --- | --- |
 | Perfil (nome, situação, cargo, empresa e local) | Glassdoor, lápis do perfil | "Matheus Neder", trabalhando, cargo e empresa atuais (TOTVS), Belo Horizonte | Site e LinkedIn |
 | Resumo | Currículo Indeed | Resumo curto em 3ª pessoa | Hero e "Sobre" do site |
-| Experiência profissional | Currículo Indeed | 11 cargos com os textos do LinkedIn em português. Cargos que só têm o ano ficam só com o ano (o mês é opcional). CONAB e AHMG sem descrição | LinkedIn (PT) e site |
+| Experiência profissional | Currículo Indeed | 11 cargos com os textos do LinkedIn em português. Cargos que só têm o ano ficam só com o ano (o mês é opcional). CONAB sem descrição, por decisão do titular | LinkedIn (PT) e site |
 | Escolaridade | Currículo Indeed | Graduação em Engenharia da Computação, PUC Minas, 2008 a 2020 | Site |
 | Competências | Currículo Indeed (aparece em "Habilidades e idiomas" do Glassdoor) | 27 competências do site, em português | Seção "Competências" do site |
 | Idiomas | Currículo Indeed | Português (língua materna) e inglês (avançado) | LinkedIn |
@@ -113,10 +115,11 @@ O Glassdoor guarda o cabeçalho do perfil, habilidades, certificações e prefer
 | Links | Currículo Indeed | Este site, LinkedIn e GitHub | Links do site |
 | Preferências de vagas | Glassdoor ("Preferências de vagas") ou Indeed ("Preferências") | Preenchidas com o titular (valores não registrados aqui) | Titular |
 | Visibilidade para recrutadores e empresas bloqueadas | Glassdoor ("Busca de vagas") ou Indeed (status do recrutamento) | Definidas pelo titular (valores não registrados aqui) | Titular |
-| Telefone, endereço e dados pessoais | Currículo Indeed | Não preenchidos | |
+| Telefone | Currículo Indeed | Preenchido (valor não registrado aqui) | |
+| Dados pessoais | Currículo Indeed | Não preenchidos | |
 | Currículo em arquivo | Glassdoor ou Indeed | Nenhum enviado | |
 
-O Indeed mostra "3 informações incompletas" no currículo: são o telefone e a descrição de CONAB e AHMG, deixados em branco de propósito.
+O Indeed mostra "1 informação incompleta" no currículo: é a descrição da CONAB, deixada em branco de propósito.
 
 ### Como atualizar
 
@@ -129,6 +132,7 @@ O Indeed mostra "3 informações incompletas" no currículo: são o telefone e a
    - Habilidades, certificados e cargos desejados entram pelo botão "Adicionar" (Enter não adiciona). No Indeed, as sugestões de competência vêm em inglês; use o "+" para manter o texto em português.
    - O portal normaliza alguns cargos (por exemplo, "Especialista em Engenharia De Software", com "De" maiúsculo).
    - Antes de deixar o perfil visível para recrutadores, cadastre as empresas que não devem vê-lo em "Empresas bloqueadas". O próprio Glassdoor avisa que não garante o bloqueio.
+   - Nas descrições, os marcadores são uma lista do próprio editor. Para mudar uma palavra, troque só o trecho, sem colar o texto inteiro.
    - Os formulários não têm opção de notificar contatos.
 3. Recarregue "Currículo e experiência" no Glassdoor e o "Currículo Indeed" e confira.
 
@@ -152,7 +156,7 @@ Detalhes do histórico:
 
 - **WebAula:** mantém o nome da empresa vindo do Lattes ("Webaula Produtos e Serviços para Educação S.A.", com link para a página da empresa no Escavador); a descrição cita "atual UOL Edtech".
 - **CONAB:** recebeu o cargo "Estagiário" e manteve a descrição do Lattes ("Vínculo: Bolsista, Enquadramento Funcional: Estagiário, Carga horária: 20").
-- **AHMG:** quando o perfil foi preenchido, o site e os currículos não tinham texto para este cargo, e a descrição é obrigatória. Foi usada uma frase curta, sem informação nova. Desde 2026-12-17 o site e os currículos descrevem o cargo; ao revisar o portal, use esse texto.
+- **AHMG:** usa a descrição do site em texto corrido, sem o nome no começo, como os outros cargos daqui.
 - **Itaú Unibanco:** o portal só aceita ano, então o período aparece como "2021 - 2021"; a descrição diz "de abril a outubro de 2021".
 - **Programador e Administrador de Sistemas:** o site e os currículos juntam os dois num item só ("Programador e administrador de sistemas"); aqui ficam separados, como nos outros portais.
 
@@ -210,3 +214,7 @@ Referenciados pelo site, mas sem edições registradas até agora:
 | 2026-11-26 | LinkedIn, MyGreenhouse, Glassdoor e Indeed | Ano de conclusão de Engenharia de Computação (PUC Minas) corrigido de 2017 para 2020, também no site e nos currículos |
 | 2026-11-28 | SoundCloud | Bio em inglês escrita a partir da seção "Music" do site |
 | 2026-12-01 | Escavador | Perfil registrado. "Histórico profissional" alinhado ao site e aos currículos: WebAula corrigida (cargo "Analista Desenvolvedor", período 2013 a 2017, não mais atual, e descrição do site), cargo "Estagiário" na CONAB e 7 cargos adicionados (TOTVS, Banco Mercantil, Itaú Unibanco, Banco Olé Consignado, AHMG e os dois autônomos). Monitoria na PUC Minas mantida |
+| 2026-12-17 | MyGreenhouse | Currículo em inglês de duas páginas enviado; About you alinhado ao novo resumo; verbos de autoria no Banco Mercantil e no Itaú; descrição da AHMG. [Detalhes](social-history/mygreenhouse.md) |
+| 2026-12-17 | LinkedIn | Abertura do Sobre (PT e EN); verbos de autoria no Itaú (PT e EN), no Banco Mercantil (EN) e no Olé Consignado (PT); nome da CONAB corrigido; descrição da AHMG (PT e EN). [Detalhes](social-history/linkedin.md) |
+| 2026-12-17 | Glassdoor e Indeed | Resumo alinhado ao do currículo; verbos no Itaú e no Olé Consignado; descrição da AHMG. [Detalhes](social-history/glassdoor-indeed.md) |
+| 2026-12-17 | Escavador | Verbos no Itaú e no Olé Consignado; descrição da AHMG no lugar da frase curta. [Detalhes](social-history/escavador.md) |
