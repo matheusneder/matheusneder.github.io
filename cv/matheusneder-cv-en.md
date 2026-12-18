@@ -11,7 +11,7 @@ Software Engineering and Architecture Specialist · Belo Horizonte, MG, Brazil
 
 ## Summary
 
-Computer engineer with 20+ years in software development and solutions architecture, much of it at Brazilian banks: Itaú Unibanco, Santander (Olé Consignado) and Banco Mercantil. Designed architectures to move mainframe systems to the public cloud in stages, without interrupting services. Experienced in distributed and event-driven systems, Kubernetes, Kafka, AWS and GCP, and in leading and mentoring teams. Now a Software Engineering Specialist at TOTVS, applying AI to software engineering.
+Computer engineer working in technology since 2003, including seven years in the banking sector, from 2017 to 2024, at institutions such as Santander, Itaú Unibanco and Banco Mercantil. Designed architectures to move mainframe systems to the public cloud in stages, without interrupting services. Experienced in distributed and event-driven systems, Kubernetes, Kafka, AWS and GCP, and in leading and mentoring teams. Now a Software Engineering Specialist at TOTVS, applying AI to software engineering.
 
 ## Core Skills
 
