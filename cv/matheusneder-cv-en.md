@@ -4,7 +4,6 @@ Matheus Villela Neder Issa
 
 Software Engineering and Architecture Specialist · Belo Horizonte, MG, Brazil
 
-- **Website:** [matheusneder.com](https://matheusneder.com/)
 - **LinkedIn:** [linkedin.com/in/matheus-neder-66b16a16](https://linkedin.com/in/matheus-neder-66b16a16)
 - **GitHub:** [github.com/matheusneder](https://github.com/matheusneder)
 - **Email:** matheusneder@gmail.com
