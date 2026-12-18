@@ -21,6 +21,10 @@ Um por plataforma, com as edições mais recentes no topo:
 
 Uma plataforma nova ganha um arquivo aqui e uma linha nesta tabela.
 
+## Plano de ajustes do currículo
+
+As entradas de 2026-12-17 citam as etapas de um plano que revisou o currículo, o site e os perfis. Ele foi concluído e apagado; a última versão está no [histórico do git](https://github.com/matheusneder/matheusneder.github.io/blob/186f2a47fe9f19cf2e7152c7a4dcb3bcdd5f2cdf/docs/plano-ajustes-curriculo.md). As decisões que continuam valendo estão em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto).
+
 ## Como registrar uma edição
 
 1. **Antes de editar**, copie do portal o texto exato de cada campo que vai mudar. Esse é o estado anterior: sem ele, a edição não pode ser desfeita.
@@ -37,7 +41,7 @@ Uma entrada por rodada de edição (uma data e um motivo), com um bloco por camp
 ````markdown
 ## 2026-12-20: Resumo curto da rodada
 
-- **Motivo:** por que a edição foi feita (por exemplo, um item do plano em docs/).
+- **Motivo:** por que a edição foi feita (por exemplo, uma mudança no site).
 - **Campos:** lista dos campos alterados.
 
 ### Experiência: Arquiteto de Soluções, Banco Olé Consignado (português)

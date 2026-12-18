@@ -6,6 +6,29 @@ Edições mais recentes no topo. As edições de 2026-11-24 a 2026-11-26 estão 
 
 <!-- Novas entradas logo abaixo desta linha. -->
 
+## 2026-12-17: Título da versão em inglês
+
+- **Motivo:** conferência cruzada da etapa 3 do [plano de ajustes do currículo](README.md#plano-de-ajustes-do-currículo). O título em inglês estava em português; em 2026-11-24 ele ainda era "Software Engineering and Architecture Specialist", e não há registro de quando mudou.
+- **Campos:** Título (EN), na aba "English" de "Editar introdução". O formulário dessa aba não tem "Notificar a rede".
+
+### Título (inglês)
+
+**Estado anterior**
+
+```text
+Especialista em Arquitetura e Engenharia de Software
+```
+
+**O que mudou:** voltou ao título em inglês, o mesmo do site e do currículo. O título em português não foi alterado.
+
+**Estado final**
+
+```text
+Software Engineering and Architecture Specialist
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
 ## 2026-12-17: Abertura do Sobre, verbos de autoria e AHMG
 
 - **Motivo:** etapa 2 do plano de ajustes do currículo (alinhar o perfil ao site e ao currículo de duas páginas).
