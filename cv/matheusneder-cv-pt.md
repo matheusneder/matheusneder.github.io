@@ -11,7 +11,7 @@ Especialista em Engenharia e Arquitetura de Software · Belo Horizonte, MG, Bras
 
 ## Resumo profissional
 
-Engenheiro de computação com mais de 20 anos em desenvolvimento de software e arquitetura de soluções, boa parte em bancos: Itaú Unibanco, Santander (Olé Consignado) e Banco Mercantil. Defini arquiteturas para migrar sistemas de mainframe para a nuvem pública por etapas, sem interromper os serviços. Experiência com sistemas distribuídos e orientados a eventos, Kubernetes, Kafka, AWS e GCP, e com liderança e mentoria. Atualmente, sou Especialista em Engenharia de Software na TOTVS, aplicando IA à engenharia de software.
+Engenheiro de computação, atuo na área de tecnologia desde 2003, com sete anos de experiência no setor bancário, entre 2017 e 2024, em instituições como Santander, Itaú Unibanco e Banco Mercantil. Defini arquiteturas para migrar sistemas de mainframe para a nuvem pública por etapas, sem interromper os serviços. Experiência com sistemas distribuídos e orientados a eventos, Kubernetes, Kafka, AWS e GCP, e com liderança e mentoria. Atualmente, na TOTVS, aplico IA à engenharia de software.
 
 ## Principais competências
 

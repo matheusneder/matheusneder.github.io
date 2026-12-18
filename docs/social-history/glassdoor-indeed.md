@@ -6,6 +6,52 @@ Edições mais recentes no topo. As edições de 2026-11-25 e 2026-11-26 estão 
 
 <!-- Novas entradas logo abaixo desta linha. -->
 
+## 2026-12-18: Sete anos no setor bancário
+
+- **Motivo:** texto definido pelo titular para dizer o período nos bancos, no lugar de "boa parte desse tempo" (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
+- **Campos:** Resumo, editado no Currículo Indeed; o Glassdoor mostrou o mesmo texto logo depois.
+
+### Resumo
+
+**Estado anterior**
+
+```text
+Matheus Neder é engenheiro de computação, especialista em engenharia e arquitetura de software, e atua na área desde 2003, boa parte desse tempo em grandes bancos: Itaú Unibanco, Santander (Olé Consignado) e Banco Mercantil. Definiu arquiteturas para migrar sistemas de mainframe para a nuvem pública por etapas, sem interromper os serviços. Tem experiência com sistemas distribuídos e orientados a eventos, Kubernetes, Kafka, AWS e GCP, e com liderança técnica e mentoria. Atualmente, trabalha na TOTVS, aplicando inteligência artificial à engenharia de software.
+```
+
+**O que mudou:** a abertura foi dividida em duas frases; a segunda traz o tempo no setor bancário e o período. O resto não mudou.
+
+**Estado final**
+
+```text
+Matheus Neder é engenheiro de computação, especialista em engenharia e arquitetura de software. Atua na área de tecnologia desde 2003, com sete anos de experiência no setor bancário, entre 2017 e 2024, em instituições como Santander, Itaú Unibanco e Banco Mercantil. Definiu arquiteturas para migrar sistemas de mainframe para a nuvem pública por etapas, sem interromper os serviços. Tem experiência com sistemas distribuídos e orientados a eventos, Kubernetes, Kafka, AWS e GCP, e com liderança técnica e mentoria. Atualmente, trabalha na TOTVS, aplicando inteligência artificial à engenharia de software.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
+## 2026-12-18: Tempo de experiência em forma de data
+
+- **Motivo:** a pedido do titular, trocar "mais de 20 anos" por uma forma mais discreta, como no site e nos currículos (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
+- **Campos:** Resumo, editado no Currículo Indeed; o Glassdoor mostrou o mesmo texto logo depois.
+
+### Resumo
+
+**Estado anterior**
+
+```text
+Matheus Neder é engenheiro de computação, especialista em engenharia e arquitetura de software, com mais de 20 anos de experiência, boa parte em grandes bancos: Itaú Unibanco, Santander (Olé Consignado) e Banco Mercantil. Definiu arquiteturas para migrar sistemas de mainframe para a nuvem pública por etapas, sem interromper os serviços. Tem experiência com sistemas distribuídos e orientados a eventos, Kubernetes, Kafka, AWS e GCP, e com liderança técnica e mentoria. Atualmente, trabalha na TOTVS, aplicando inteligência artificial à engenharia de software.
+```
+
+**O que mudou:** na primeira frase, a contagem de anos virou "desde 2003". O resto não mudou.
+
+**Estado final**
+
+```text
+Matheus Neder é engenheiro de computação, especialista em engenharia e arquitetura de software, e atua na área desde 2003, boa parte desse tempo em grandes bancos: Itaú Unibanco, Santander (Olé Consignado) e Banco Mercantil. Definiu arquiteturas para migrar sistemas de mainframe para a nuvem pública por etapas, sem interromper os serviços. Tem experiência com sistemas distribuídos e orientados a eventos, Kubernetes, Kafka, AWS e GCP, e com liderança técnica e mentoria. Atualmente, trabalha na TOTVS, aplicando inteligência artificial à engenharia de software.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
 ## 2026-12-18: Link do site retirado
 
 - **Motivo:** decisão do titular de não divulgar o link do site nos perfis de carreira (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
