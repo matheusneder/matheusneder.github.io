@@ -6,6 +6,49 @@ Edições mais recentes no topo. As edições de 2026-11-25 e 2026-11-26 estão 
 
 <!-- Novas entradas logo abaixo desta linha. -->
 
+## 2026-12-18: Link do site retirado
+
+- **Motivo:** decisão do titular de não divulgar o link do site nos perfis de carreira e nos currículos (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
+- **Campos:** Online profiles (Website); Resume.
+
+### Online profiles: Website
+
+**Estado anterior**
+
+```text
+https://matheusneder.com/
+```
+
+**O que mudou:** o campo foi esvaziado. LinkedIn e Github não mudaram.
+
+**Estado final**
+
+```text
+(vazio)
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
+### Resume
+
+**Estado anterior**
+
+```text
+matheusneder-cv-en.pdf (duas páginas, com a linha "Website: matheusneder.com" nos contatos)
+```
+
+**O que mudou:** trocado pelo PDF gerado do currículo sem essa linha. O resto do texto é o mesmo.
+
+**Estado final**
+
+```text
+matheusneder-cv-en.pdf (duas páginas, sem a linha "Website")
+```
+
+**Para desfazer:** gerar o PDF a partir de `cv/matheusneder-cv-en.md` no commit bd7932f com `scripts/build_cv.py` e enviar de novo.
+
+Desta vez, o envio do PDF não alterou nenhum outro campo do perfil.
+
 ## 2026-12-17: Currículo novo, resumo e verbos de autoria
 
 - **Motivo:** etapa 2 do plano de ajustes do currículo (alinhar o portal ao site e ao currículo de duas páginas).

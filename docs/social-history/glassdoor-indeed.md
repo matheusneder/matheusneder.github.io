@@ -6,6 +6,32 @@ Edições mais recentes no topo. As edições de 2026-11-25 e 2026-11-26 estão 
 
 <!-- Novas entradas logo abaixo desta linha. -->
 
+## 2026-12-18: Link do site retirado
+
+- **Motivo:** decisão do titular de não divulgar o link do site nos perfis de carreira (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
+- **Campos:** Links, editado no Currículo Indeed. O Glassdoor não mostra os links em "Currículo e experiência".
+
+### Links
+
+**Estado anterior**
+
+```text
+https://www.linkedin.com/in/matheus-neder-66b16a16/
+https://matheusneder.com/
+https://github.com/matheusneder
+```
+
+**O que mudou:** o link do site foi excluído.
+
+**Estado final**
+
+```text
+https://www.linkedin.com/in/matheus-neder-66b16a16/
+https://github.com/matheusneder
+```
+
+**Para desfazer:** acrescentar o link de novo na seção "Links" do Currículo Indeed.
+
 ## 2026-12-17: Resumo, verbos de autoria e AHMG
 
 - **Motivo:** etapa 2 do plano de ajustes do currículo (alinhar o perfil ao site e ao currículo de duas páginas).
