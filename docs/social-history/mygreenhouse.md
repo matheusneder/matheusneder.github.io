@@ -149,4 +149,4 @@ PUC Minas, 2008 - 2020
 
 ### Efeito do envio do PDF
 
-Ao receber um currículo, o portal aplica os dados lidos do arquivo sem esperar o botão "Save". Desta vez, além do grau da formação, trocou o sobrenome em Contact info por "Neder"; ele foi devolvido ao valor anterior ("Villela Neder Issa"). Os cargos, o About you, as competências e as preferências não mudaram.
+Ao receber um currículo, o portal aplica os dados lidos do arquivo sem esperar o botão "Save". Desta vez, além do grau da formação, trocou o sobrenome em Contact info por "Neder"; ele foi devolvido ao valor anterior ("Villela Neder Issa"). Mais tarde, no mesmo dia, o campo aparecia de novo como "Neder" (causa não verificada), e o titular decidiu manter assim, igual ao topo do currículo, ao LinkedIn, ao Glassdoor e ao Indeed (o Escavador usa o nome completo). Os cargos, o About you, as competências e as preferências não mudaram.

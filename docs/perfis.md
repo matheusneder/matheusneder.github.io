@@ -14,6 +14,12 @@ Registro dos perfis mantidos em nome de Matheus Neder fora deste site: o que cad
 - Sem travessão (—); use vírgula, dois-pontos ou parênteses.
 - Sem métricas: nenhum número de resultado (percentuais, volumes, prazos) que o titular não tenha fornecido. O texto descreve o trabalho de forma direta, sem expressões vagas.
 - O componente de SQL da TOTVS aparece só no cargo da TOTVS, nunca em resumos (Sobre, About you, resumo do currículo).
+- **Autoria:** o titular conduziu estas quatro conquistas, então o verbo é o forte em todos os lugares (site, currículos e portais), nunca "participou" nem "helped":
+  - Itaú Unibanco, arquitetura de oferta de crédito: "Reformulou" / "Redesigned";
+  - Olé Consignado, serviços de comissionamento: "Reformulou" / "Redesigned";
+  - Olé Consignado, processo com revisão de código e testes: "Definiu" / "Set up";
+  - Banco Mercantil, tecnologias de código aberto: "Adotou" / "Adopted".
+- **Períodos** dos quatro cargos mais recentes, confirmados pelo titular: Olé Consignado, jun 2017 a abr 2021; Itaú Unibanco, abr 2021 a out 2021; Banco Mercantil, nov 2021 a set 2024; TOTVS, desde out 2024. Os anteriores têm só o ano.
 - Quando o portal tem versões em português e inglês, as duas devem dizer a mesma coisa.
 
 ## Resumo
@@ -55,6 +61,7 @@ Cargos em "Experiência" com só o ano (sem mês): webAula, CONAB, PUC Minas (pe
    - **Cargos com só o ano:** o formulário em português abre com o mês atual preenchido, e salvar a versão em inglês também grava o mês atual. Salve primeiro o inglês e por último o português, voltando "Mês de início" e "Mês de término" para "Month" antes de salvar.
    - **Cargo novo:** o formulário vem com "Trabalho aqui atualmente" marcado e, no fim, "Atualizar título do perfil" apontando para o novo cargo. Desmarque o primeiro se o cargo não for atual, não marque "Encerrar cargo atual" e mantenha o título atual.
    - **Formulários em inglês:** a digitação às vezes perde caracteres. Confira o texto salvo. O formulário de cargo em inglês só tem cargo, empresa e descrição (sem datas nem "Notificar a rede"); enquanto a descrição em inglês não é preenchida, ele mostra a do português.
+   - **Título em inglês:** fica na aba "English" de "Editar introdução" (`.../edit/forms/intro/new/?language=en&country=US`). Em 2026-12-17 ele estava em português, sem registro de quando mudou; confira-o em `?locale=en-US` depois de mexer no perfil.
    - **Formação acadêmica:** ao salvar, o LinkedIn sugere compartilhar a atualização e depois conectar com pessoas da instituição. Clique em "Ignorar" e em "Pular". Diferente dos cargos, a formação com só o ano continua sem mês depois de salva.
 5. Confira o resultado em `/details/experience/` (PT) e `/details/experience/?locale=en-US` (EN).
 
@@ -64,6 +71,8 @@ Cargos em "Experiência" com só o ano (sem mês): webAula, CONAB, PUC Minas (pe
 - O cargo "Undergraduate Research Assistant" (PUC Minas) está em inglês também no perfil em português.
 - O título em PT está em ordem diferente do site ("Arquitetura e Engenharia" no LinkedIn, "Engenharia e Arquitetura" no site).
 - "Programador" e "Sysadmin" (autônomo, 2003 a 2009) são dois cargos aqui e nos outros portais; o site e os currículos juntam os dois num item só.
+- Três empresas aparecem com outro nome: "Mercantil do Brasil" (site: "Banco Mercantil"), "Santander Brasil" (site: "Banco Olé Consignado · Santander Brasil") e "webAula" (site: "WebAula"). As descrições usam os nomes do site.
+- "Editor de Vídeo" (Fundação Cultural Campos de Minas, 2001 a 2003) está aqui, no MyGreenhouse, no Glassdoor e no Indeed, mas não no site, nos currículos nem no Escavador.
 
 ## MyGreenhouse
 
@@ -76,7 +85,7 @@ Cargos em "Experiência" com só o ano (sem mês): webAula, CONAB, PUC Minas (pe
 | Education | Bachelor's Degree em Computer Engineering (PUC Minas, 2008 a 2020). Lean Six Sigma Yellow Belt e Students to Business Program, cadastrados em 2026-11-25, não apareciam mais em 2026-12-17, antes das edições desse dia (causa não verificada) | Site e LinkedIn |
 | Skills | 25 competências (limite do portal): arquitetura de software e de soluções, microsserviços, sistemas distribuídos, arquitetura orientada a eventos, modernização de legados, DDD, TDD, Apache Kafka, OpenTelemetry, AWS, GCP, Azure, Kubernetes, Terraform, C#, .NET, Java, Go, Python, SQL Server, PostgreSQL, Oracle Database, Linux e IA aplicada à engenharia de software | Seção "Competências" do site |
 | Resume | `matheusneder-cv-en.pdf`, o currículo em inglês de duas páginas | [`cv/matheusneder-cv-en.md`](../cv/matheusneder-cv-en.md) |
-| Contact info | Nome, telefone e localização (valores não registrados aqui) | Titular |
+| Contact info | Nome e sobrenome ("Matheus" e "Neder", como no topo do currículo, no LinkedIn, no Glassdoor e no Indeed), telefone e localização (valores não registrados aqui) | Titular |
 | Online profiles | LinkedIn, GitHub e este site | Links do site |
 | Work preferences | Preenchidas com o titular (valores não registrados aqui) | Titular e LinkedIn |
 | Voluntary self-identification | Não preenchida, por decisão do titular | |
@@ -140,6 +149,8 @@ O Indeed mostra "1 informação incompleta" no currículo: é a descrição da C
 
 - Dois cargos estão traduzidos aqui e não no LinkedIn em português: "Pesquisador de Iniciação Científica" (LinkedIn: "Undergraduate Research Assistant") e "Administrador de Sistemas" (LinkedIn: "Sysadmin").
 - "Students to Business Program" (curso) não foi cadastrado.
+- O Banco Mercantil aparece como "Banco Mercantil do Brasil".
+- O inglês aparece só como "Avançado"; o site e os currículos dizem "leitura e escrita avançadas, conversação intermediária".
 
 ## Escavador
 
@@ -150,7 +161,7 @@ Perfil público em português. Quase todo o conteúdo (formação, formação co
 | Seção | Conteúdo | Origem |
 | --- | --- | --- |
 | Histórico profissional | 10 cargos: os 9 do site e dos currículos (TOTVS, Banco Mercantil, Itaú Unibanco, Banco Olé Consignado / Santander Brasil, WebAula, CONAB, AHMG / Hospital Vila da Serra, Programador e Administrador de Sistemas, os dois últimos como "Autônomo") e a monitoria na PUC Minas (2009 a 2010), vinda do Lattes. Os 5 principais usam os textos do site em texto corrido, terminando com uma linha de tecnologias; os dois autônomos usam o texto do currículo reescrito em 3ª pessoa | Seção "Experiência" do site e currículos |
-| Cabeçalho ("Engenheiro da Computação", Belo Horizonte), serviços e seções importadas do Lattes | Não alterados | Lattes |
+| Cabeçalho ("Engenheiro da Computação", Belo Horizonte), texto de apresentação, serviços e seções importadas do Lattes | Não alterados | Lattes (a origem do texto de apresentação não foi verificada) |
 
 Detalhes do histórico:
 
@@ -178,6 +189,7 @@ Detalhes do histórico:
 
 - A monitoria na PUC Minas (2009 a 2010), vinda do Lattes, não está no site nem nos currículos. Foi mantida por decisão do titular.
 - O período do Itaú aparece como "2021 - 2021" (o site diz "abr 2021 a out 2021").
+- O texto de apresentação, abaixo do nome, não foi alinhado ao site: diz que Matheus "atuou" na TOTVS, embora o cargo seja atual, e usa "S/A" nos nomes das empresas.
 - As seções importadas do Lattes usam os textos de lá, diferentes do site: por exemplo, o ACM ICPC 2009 aparece como "Honorable Mention" e o Lean Six Sigma Yellow Belt aparece ligado ao Banco Olé Bonsucesso Consignado.
 
 ## SoundCloud
@@ -218,3 +230,6 @@ Referenciados pelo site, mas sem edições registradas até agora:
 | 2026-12-17 | LinkedIn | Abertura do Sobre (PT e EN); verbos de autoria no Itaú (PT e EN), no Banco Mercantil (EN) e no Olé Consignado (PT); nome da CONAB corrigido; descrição da AHMG (PT e EN). [Detalhes](social-history/linkedin.md) |
 | 2026-12-17 | Glassdoor e Indeed | Resumo alinhado ao do currículo; verbos no Itaú e no Olé Consignado; descrição da AHMG. [Detalhes](social-history/glassdoor-indeed.md) |
 | 2026-12-17 | Escavador | Verbos no Itaú e no Olé Consignado; descrição da AHMG no lugar da frase curta. [Detalhes](social-history/escavador.md) |
+| 2026-12-17 | LinkedIn | Título da versão em inglês, que estava em português, devolvido para "Software Engineering and Architecture Specialist". [Detalhes](social-history/linkedin.md) |
+| 2026-12-17 | MyGreenhouse | Sobrenome mantido como "Neder", por decisão do titular |
+| 2026-12-17 | Todos, menos o SoundCloud | Conferência cruzada de cargos, empresas, períodos e verbos entre o site, os currículos e os portais, que fecha o [plano de ajustes do currículo](https://github.com/matheusneder/matheusneder.github.io/blob/186f2a47fe9f19cf2e7152c7a4dcb3bcdd5f2cdf/docs/plano-ajustes-curriculo.md). Os textos dos cinco cargos principais estão iguais aos do site; o que ainda difere está nas divergências conhecidas de cada portal |

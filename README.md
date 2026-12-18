@@ -129,7 +129,7 @@ Ao alterar conteúdo, revise também:
 
 ### Perfis em outros portais
 
-Os perfis mantidos em outros portais (LinkedIn, MyGreenhouse, Glassdoor e Indeed) seguem o conteúdo do site. O registro do que cada um contém e de como atualizá-lo fica em [`docs/perfis.md`](docs/perfis.md); ao mudar o conteúdo do site, revise esses perfis e atualize o registro. O texto de antes e o de depois de cada edição fica em [`docs/social-history/`](docs/social-history/), um arquivo por portal, para que qualquer mudança possa ser desfeita.
+Os perfis mantidos em outros portais (LinkedIn, MyGreenhouse, Glassdoor, Indeed e Escavador) seguem o conteúdo do site. O registro do que cada um contém e de como atualizá-lo fica em [`docs/perfis.md`](docs/perfis.md); ao mudar o conteúdo do site, revise esses perfis e atualize o registro. O texto de antes e o de depois de cada edição fica em [`docs/social-history/`](docs/social-history/), um arquivo por portal, para que qualquer mudança possa ser desfeita.
 
 ### Currículo (`/cv/`)
 
