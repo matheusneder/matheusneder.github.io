@@ -6,6 +6,208 @@ Edições mais recentes no topo. As edições de 2026-11-24 a 2026-11-26 estão 
 
 <!-- Novas entradas logo abaixo desta linha. -->
 
+## 2026-12-18: Sete anos no setor bancário
+
+- **Motivo:** texto definido pelo titular para dizer o período nos bancos, no lugar de "boa parte desse tempo" (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
+- **Campos:** Sobre (PT e EN). O formulário não tem "Notificar a rede".
+
+### Sobre (português)
+
+**Estado anterior**
+
+```text
+Matheus Neder é engenheiro de computação, especialista em engenharia e arquitetura de software, e atua na área desde 2003, boa parte desse tempo em grandes bancos: Itaú Unibanco, Santander (Olé Consignado) e Banco Mercantil. Seu trabalho vai da migração de sistemas de mainframe para a nuvem a soluções que aplicam inteligência artificial à engenharia de software.
+
+Formado em Engenharia de Computação pela PUC Minas, começou a trabalhar com software em 2003, desenvolvendo sites e administrando servidores Linux como autônomo. Depois vieram o desenvolvimento de produtos e a arquitetura de soluções, com vários anos no setor financeiro, lidando com os requisitos de segurança, confiabilidade e governança dos bancos.
+
+Nesse período, definiu arquiteturas para migrar sistemas de mainframe para a nuvem aos poucos, mantendo os serviços em operação. No Olé Consignado, participou da adoção de um dos primeiros clusters Kubernetes on-premises de Belo Horizonte e reformulou os serviços de comissionamento com Apache Kafka.
+
+Nas decisões de arquitetura, considera o desempenho, o custo, a capacidade de crescer e a integração com o que já existe. Também acompanha o dia a dia das equipes, tanto nas tarefas de rotina quanto na resolução de incidentes. Tem experiência com equipes de diferentes áreas, inclusive remotas, e com liderança técnica, mentoria e revisão de práticas de desenvolvimento.
+
+Principais áreas de trabalho:
+• Arquitetura de soluções e modernização de sistemas legados
+• Sistemas distribuídos e arquiteturas orientadas a eventos
+• Cloud (AWS, GCP, Azure), Kubernetes e infraestrutura como código
+• Inteligência artificial aplicada à engenharia de software
+• Práticas de engenharia: DDD, TDD e, mais recentemente, SDD
+
+Tecnologias com que trabalha: C#/.NET, Java, Go, C/C++, Python, Apache Kafka, Kubernetes, Terraform, Linux, SQL Server, PostgreSQL, Oracle e ferramentas de IA como o Claude Code.
+```
+
+**O que mudou:** a abertura foi dividida em duas frases; a segunda traz o tempo no setor bancário e o período. O resto não mudou.
+
+**Estado final**
+
+```text
+Matheus Neder é engenheiro de computação, especialista em engenharia e arquitetura de software. Atua na área de tecnologia desde 2003, com sete anos de experiência no setor bancário, entre 2017 e 2024, em instituições como Santander, Itaú Unibanco e Banco Mercantil. Seu trabalho vai da migração de sistemas de mainframe para a nuvem a soluções que aplicam inteligência artificial à engenharia de software.
+
+Formado em Engenharia de Computação pela PUC Minas, começou a trabalhar com software em 2003, desenvolvendo sites e administrando servidores Linux como autônomo. Depois vieram o desenvolvimento de produtos e a arquitetura de soluções, com vários anos no setor financeiro, lidando com os requisitos de segurança, confiabilidade e governança dos bancos.
+
+Nesse período, definiu arquiteturas para migrar sistemas de mainframe para a nuvem aos poucos, mantendo os serviços em operação. No Olé Consignado, participou da adoção de um dos primeiros clusters Kubernetes on-premises de Belo Horizonte e reformulou os serviços de comissionamento com Apache Kafka.
+
+Nas decisões de arquitetura, considera o desempenho, o custo, a capacidade de crescer e a integração com o que já existe. Também acompanha o dia a dia das equipes, tanto nas tarefas de rotina quanto na resolução de incidentes. Tem experiência com equipes de diferentes áreas, inclusive remotas, e com liderança técnica, mentoria e revisão de práticas de desenvolvimento.
+
+Principais áreas de trabalho:
+• Arquitetura de soluções e modernização de sistemas legados
+• Sistemas distribuídos e arquiteturas orientadas a eventos
+• Cloud (AWS, GCP, Azure), Kubernetes e infraestrutura como código
+• Inteligência artificial aplicada à engenharia de software
+• Práticas de engenharia: DDD, TDD e, mais recentemente, SDD
+
+Tecnologias com que trabalha: C#/.NET, Java, Go, C/C++, Python, Apache Kafka, Kubernetes, Terraform, Linux, SQL Server, PostgreSQL, Oracle e ferramentas de IA como o Claude Code.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
+### Sobre (inglês)
+
+**Estado anterior**
+
+```text
+Matheus Neder is a computer engineer specializing in software engineering and architecture, working in the field since 2003, much of that time at major Brazilian banks: Itaú Unibanco, Santander (Olé Consignado) and Banco Mercantil. His work ranges from moving mainframe systems to the cloud to developing solutions that apply artificial intelligence to software engineering.
+
+He has a degree in Computer Engineering from PUC Minas in Brazil. He started working in software in 2003 as a freelance web developer and Linux systems administrator. Since then, he has worked in product development, software engineering and solutions architecture, dealing with the security, reliability and governance requirements of banks.
+
+At those banks, he designed architectures for moving mainframe systems to the cloud while keeping existing services running. At Olé Consignado, he also helped introduce one of the first on-premises Kubernetes clusters in Belo Horizonte, and he redesigned the commission services to use asynchronous messaging with Apache Kafka.
+
+His work involves decisions about performance, growth, integration and cost, as well as the day-to-day problems of keeping systems running. He has led technical teams, mentored developers and worked with colleagues across disciplines and locations.
+
+Main areas of work:
+• Solutions architecture and legacy modernization
+• Distributed systems and event-driven architectures
+• Cloud (AWS, GCP, Azure), Kubernetes and infrastructure as code
+• Artificial intelligence applied to software engineering
+• Engineering practices: DDD, TDD and, more recently, SDD
+
+Technologies he works with: C#/.NET, Java, Go, C/C++, Python, Apache Kafka, Kubernetes, Terraform, Linux, SQL Server, PostgreSQL, Oracle and AI tools such as Claude Code.
+```
+
+**O que mudou:** a mesma mudança da versão em português.
+
+**Estado final**
+
+```text
+Matheus Neder is a computer engineer specializing in software engineering and architecture. He has worked in technology since 2003, including seven years in the banking sector, from 2017 to 2024, at institutions such as Santander, Itaú Unibanco and Banco Mercantil. His work ranges from moving mainframe systems to the cloud to developing solutions that apply artificial intelligence to software engineering.
+
+He has a degree in Computer Engineering from PUC Minas in Brazil. He started working in software in 2003 as a freelance web developer and Linux systems administrator. Since then, he has worked in product development, software engineering and solutions architecture, dealing with the security, reliability and governance requirements of banks.
+
+At those banks, he designed architectures for moving mainframe systems to the cloud while keeping existing services running. At Olé Consignado, he also helped introduce one of the first on-premises Kubernetes clusters in Belo Horizonte, and he redesigned the commission services to use asynchronous messaging with Apache Kafka.
+
+His work involves decisions about performance, growth, integration and cost, as well as the day-to-day problems of keeping systems running. He has led technical teams, mentored developers and worked with colleagues across disciplines and locations.
+
+Main areas of work:
+• Solutions architecture and legacy modernization
+• Distributed systems and event-driven architectures
+• Cloud (AWS, GCP, Azure), Kubernetes and infrastructure as code
+• Artificial intelligence applied to software engineering
+• Engineering practices: DDD, TDD and, more recently, SDD
+
+Technologies he works with: C#/.NET, Java, Go, C/C++, Python, Apache Kafka, Kubernetes, Terraform, Linux, SQL Server, PostgreSQL, Oracle and AI tools such as Claude Code.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
+## 2026-12-18: Tempo de experiência em forma de data
+
+- **Motivo:** a pedido do titular, trocar "mais de 20 anos" por uma forma mais discreta, como no site e nos currículos (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
+- **Campos:** Sobre (PT e EN). O formulário não tem "Notificar a rede".
+
+### Sobre (português)
+
+**Estado anterior**
+
+```text
+Matheus Neder é engenheiro de computação, especialista em engenharia e arquitetura de software, com mais de 20 anos de experiência, boa parte em grandes bancos: Itaú Unibanco, Santander (Olé Consignado) e Banco Mercantil. Seu trabalho vai da migração de sistemas de mainframe para a nuvem a soluções que aplicam inteligência artificial à engenharia de software.
+
+Formado em Engenharia de Computação pela PUC Minas, começou a trabalhar com software em 2003, desenvolvendo sites e administrando servidores Linux como autônomo. Depois vieram o desenvolvimento de produtos e a arquitetura de soluções, com vários anos no setor financeiro, lidando com os requisitos de segurança, confiabilidade e governança dos bancos.
+
+Nesse período, definiu arquiteturas para migrar sistemas de mainframe para a nuvem aos poucos, mantendo os serviços em operação. No Olé Consignado, participou da adoção de um dos primeiros clusters Kubernetes on-premises de Belo Horizonte e reformulou os serviços de comissionamento com Apache Kafka.
+
+Nas decisões de arquitetura, considera o desempenho, o custo, a capacidade de crescer e a integração com o que já existe. Também acompanha o dia a dia das equipes, tanto nas tarefas de rotina quanto na resolução de incidentes. Tem experiência com equipes de diferentes áreas, inclusive remotas, e com liderança técnica, mentoria e revisão de práticas de desenvolvimento.
+
+Principais áreas de trabalho:
+• Arquitetura de soluções e modernização de sistemas legados
+• Sistemas distribuídos e arquiteturas orientadas a eventos
+• Cloud (AWS, GCP, Azure), Kubernetes e infraestrutura como código
+• Inteligência artificial aplicada à engenharia de software
+• Práticas de engenharia: DDD, TDD e, mais recentemente, SDD
+
+Tecnologias com que trabalha: C#/.NET, Java, Go, C/C++, Python, Apache Kafka, Kubernetes, Terraform, Linux, SQL Server, PostgreSQL, Oracle e ferramentas de IA como o Claude Code.
+```
+
+**O que mudou:** na primeira frase, a contagem de anos virou "desde 2003". O resto não mudou.
+
+**Estado final**
+
+```text
+Matheus Neder é engenheiro de computação, especialista em engenharia e arquitetura de software, e atua na área desde 2003, boa parte desse tempo em grandes bancos: Itaú Unibanco, Santander (Olé Consignado) e Banco Mercantil. Seu trabalho vai da migração de sistemas de mainframe para a nuvem a soluções que aplicam inteligência artificial à engenharia de software.
+
+Formado em Engenharia de Computação pela PUC Minas, começou a trabalhar com software em 2003, desenvolvendo sites e administrando servidores Linux como autônomo. Depois vieram o desenvolvimento de produtos e a arquitetura de soluções, com vários anos no setor financeiro, lidando com os requisitos de segurança, confiabilidade e governança dos bancos.
+
+Nesse período, definiu arquiteturas para migrar sistemas de mainframe para a nuvem aos poucos, mantendo os serviços em operação. No Olé Consignado, participou da adoção de um dos primeiros clusters Kubernetes on-premises de Belo Horizonte e reformulou os serviços de comissionamento com Apache Kafka.
+
+Nas decisões de arquitetura, considera o desempenho, o custo, a capacidade de crescer e a integração com o que já existe. Também acompanha o dia a dia das equipes, tanto nas tarefas de rotina quanto na resolução de incidentes. Tem experiência com equipes de diferentes áreas, inclusive remotas, e com liderança técnica, mentoria e revisão de práticas de desenvolvimento.
+
+Principais áreas de trabalho:
+• Arquitetura de soluções e modernização de sistemas legados
+• Sistemas distribuídos e arquiteturas orientadas a eventos
+• Cloud (AWS, GCP, Azure), Kubernetes e infraestrutura como código
+• Inteligência artificial aplicada à engenharia de software
+• Práticas de engenharia: DDD, TDD e, mais recentemente, SDD
+
+Tecnologias com que trabalha: C#/.NET, Java, Go, C/C++, Python, Apache Kafka, Kubernetes, Terraform, Linux, SQL Server, PostgreSQL, Oracle e ferramentas de IA como o Claude Code.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
+### Sobre (inglês)
+
+**Estado anterior**
+
+```text
+Matheus Neder is a computer engineer specializing in software engineering and architecture, with more than 20 years of experience, much of it at major Brazilian banks: Itaú Unibanco, Santander (Olé Consignado) and Banco Mercantil. His work ranges from moving mainframe systems to the cloud to developing solutions that apply artificial intelligence to software engineering.
+
+He has a degree in Computer Engineering from PUC Minas in Brazil. He started working in software in 2003 as a freelance web developer and Linux systems administrator. Since then, he has worked in product development, software engineering and solutions architecture, dealing with the security, reliability and governance requirements of banks.
+
+At those banks, he designed architectures for moving mainframe systems to the cloud while keeping existing services running. At Olé Consignado, he also helped introduce one of the first on-premises Kubernetes clusters in Belo Horizonte, and he redesigned the commission services to use asynchronous messaging with Apache Kafka.
+
+His work involves decisions about performance, growth, integration and cost, as well as the day-to-day problems of keeping systems running. He has led technical teams, mentored developers and worked with colleagues across disciplines and locations.
+
+Main areas of work:
+• Solutions architecture and legacy modernization
+• Distributed systems and event-driven architectures
+• Cloud (AWS, GCP, Azure), Kubernetes and infrastructure as code
+• Artificial intelligence applied to software engineering
+• Engineering practices: DDD, TDD and, more recently, SDD
+
+Technologies he works with: C#/.NET, Java, Go, C/C++, Python, Apache Kafka, Kubernetes, Terraform, Linux, SQL Server, PostgreSQL, Oracle and AI tools such as Claude Code.
+```
+
+**O que mudou:** a mesma mudança da versão em português.
+
+**Estado final**
+
+```text
+Matheus Neder is a computer engineer specializing in software engineering and architecture, working in the field since 2003, much of that time at major Brazilian banks: Itaú Unibanco, Santander (Olé Consignado) and Banco Mercantil. His work ranges from moving mainframe systems to the cloud to developing solutions that apply artificial intelligence to software engineering.
+
+He has a degree in Computer Engineering from PUC Minas in Brazil. He started working in software in 2003 as a freelance web developer and Linux systems administrator. Since then, he has worked in product development, software engineering and solutions architecture, dealing with the security, reliability and governance requirements of banks.
+
+At those banks, he designed architectures for moving mainframe systems to the cloud while keeping existing services running. At Olé Consignado, he also helped introduce one of the first on-premises Kubernetes clusters in Belo Horizonte, and he redesigned the commission services to use asynchronous messaging with Apache Kafka.
+
+His work involves decisions about performance, growth, integration and cost, as well as the day-to-day problems of keeping systems running. He has led technical teams, mentored developers and worked with colleagues across disciplines and locations.
+
+Main areas of work:
+• Solutions architecture and legacy modernization
+• Distributed systems and event-driven architectures
+• Cloud (AWS, GCP, Azure), Kubernetes and infrastructure as code
+• Artificial intelligence applied to software engineering
+• Engineering practices: DDD, TDD and, more recently, SDD
+
+Technologies he works with: C#/.NET, Java, Go, C/C++, Python, Apache Kafka, Kubernetes, Terraform, Linux, SQL Server, PostgreSQL, Oracle and AI tools such as Claude Code.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
 ## 2026-12-18: Link do site retirado
 
 - **Motivo:** decisão do titular de não divulgar o link do site nos perfis de carreira (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
