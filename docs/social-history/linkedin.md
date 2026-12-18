@@ -6,6 +6,26 @@ Edições mais recentes no topo. As edições de 2026-11-24 a 2026-11-26 estão 
 
 <!-- Novas entradas logo abaixo desta linha. -->
 
+## 2026-12-18: Link do site retirado
+
+- **Motivo:** decisão do titular de não divulgar o link do site nos perfis de carreira (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
+- **Campos:** Informações de contato, campo Site. O formulário não tem "Notificar a rede".
+
+### Informações de contato: Site
+
+**Estado anterior**
+
+- `https://github.com/matheusneder/`, tipo "Outro"
+- `matheusneder.com`, tipo "Pessoal"
+
+**O que mudou:** o segundo site foi removido.
+
+**Estado final**
+
+- `https://github.com/matheusneder/`, tipo "Outro"
+
+**Para desfazer:** em "Editar informações de contato", usar "Adicionar site" com a URL e o tipo do estado anterior.
+
 ## 2026-12-17: Título da versão em inglês
 
 - **Motivo:** conferência cruzada da etapa 3 do [plano de ajustes do currículo](README.md#plano-de-ajustes-do-currículo). O título em inglês estava em português; em 2026-11-24 ele ainda era "Software Engineering and Architecture Specialist", e não há registro de quando mudou.

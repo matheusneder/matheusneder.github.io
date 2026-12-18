@@ -21,15 +21,16 @@ Registro dos perfis mantidos em nome de Matheus Neder fora deste site: o que cad
   - Banco Mercantil, tecnologias de código aberto: "Adotou" / "Adopted".
 - **Períodos** dos quatro cargos mais recentes, confirmados pelo titular: Olé Consignado, jun 2017 a abr 2021; Itaú Unibanco, abr 2021 a out 2021; Banco Mercantil, nov 2021 a set 2024; TOTVS, desde out 2024. Os anteriores têm só o ano.
 - Quando o portal tem versões em português e inglês, as duas devem dizer a mesma coisa.
+- **Link para este site:** por decisão do titular (2026-12-18), os currículos, o LinkedIn, o MyGreenhouse, o Glassdoor e o Indeed não trazem link para matheusneder.com. O link continua no SoundCloud e no GitHub (campo URL e README do perfil).
 
 ## Resumo
 
 | Portal | Endereço | Idiomas | Última atualização |
 | --- | --- | --- | --- |
-| LinkedIn | https://www.linkedin.com/in/matheus-neder-66b16a16/ | Português (perfil principal) e inglês (perfil secundário) | 2026-12-17 |
-| MyGreenhouse | https://my.greenhouse.io/profile | Inglês | 2026-12-17 |
-| Glassdoor | https://www.glassdoor.com.br/member/profile | Português | 2026-12-17 |
-| Indeed | https://profile.indeed.com/ | Português | 2026-12-17 |
+| LinkedIn | https://www.linkedin.com/in/matheus-neder-66b16a16/ | Português (perfil principal) e inglês (perfil secundário) | 2026-12-18 |
+| MyGreenhouse | https://my.greenhouse.io/profile | Inglês | 2026-12-18 |
+| Glassdoor | https://www.glassdoor.com.br/member/profile | Português | 2026-12-18 |
+| Indeed | https://profile.indeed.com/ | Português | 2026-12-18 |
 | Escavador | https://matheusneder.escavador.com/ | Português | 2026-12-17 |
 | SoundCloud | (endereço a registrar) | Inglês | 2026-11-28 |
 
@@ -48,6 +49,7 @@ Glassdoor e Indeed são da mesma empresa e compartilham o perfil: o que é edita
 | Reconhecimentos e prêmios | Destaque Acadêmico (2008 e 2011) e ACM ICPC, Fase Final Brasileira (2009, sem mês: o LinkedIn exibe "jan. de 2009") | Só PT | Seção "Formação" do site |
 | Voluntariado | Teacher, PUC Minas, 2013 até hoje, causa Educação | Texto em inglês, também no perfil principal (o LinkedIn não traduz esta seção) | Fonte da seção "Voluntariado" do site |
 | Formação acadêmica | Bachelor of Engineering (BEng), Computer Engineering, PUC Minas, 2008 a 2020 (só os anos, sem mês) | PT e EN (as datas são as mesmas nas duas versões) | Seção "Formação" do site |
+| Informações de contato (campo Site) | Só o GitHub, sem o link deste site | Não se aplica | Titular |
 | Licenças, cursos, competências, idiomas, recomendações | Não alterados | | |
 
 Cargos em "Experiência" com só o ano (sem mês): webAula, CONAB, PUC Minas (pesquisa), AHMG / Hospital Vila da Serra, Programador e Sysadmin (autônomo) e Editor de Vídeo.
@@ -86,7 +88,7 @@ Cargos em "Experiência" com só o ano (sem mês): webAula, CONAB, PUC Minas (pe
 | Skills | 25 competências (limite do portal): arquitetura de software e de soluções, microsserviços, sistemas distribuídos, arquitetura orientada a eventos, modernização de legados, DDD, TDD, Apache Kafka, OpenTelemetry, AWS, GCP, Azure, Kubernetes, Terraform, C#, .NET, Java, Go, Python, SQL Server, PostgreSQL, Oracle Database, Linux e IA aplicada à engenharia de software | Seção "Competências" do site |
 | Resume | `matheusneder-cv-en.pdf`, o currículo em inglês de duas páginas | [`cv/matheusneder-cv-en.md`](../cv/matheusneder-cv-en.md) |
 | Contact info | Nome e sobrenome ("Matheus" e "Neder", como no topo do currículo, no LinkedIn, no Glassdoor e no Indeed), telefone e localização (valores não registrados aqui) | Titular |
-| Online profiles | LinkedIn, GitHub e este site | Links do site |
+| Online profiles | LinkedIn e GitHub. O campo Website fica vazio, por decisão do titular | Links do site |
 | Work preferences | Preenchidas com o titular (valores não registrados aqui) | Titular e LinkedIn |
 | Voluntary self-identification | Não preenchida, por decisão do titular | |
 
@@ -121,7 +123,7 @@ O Glassdoor guarda o cabeçalho do perfil, habilidades, certificações e prefer
 | Idiomas | Currículo Indeed | Português (língua materna) e inglês (avançado) | LinkedIn |
 | Certificações | Glassdoor ou Currículo Indeed | Lean Six Sigma Yellow Belt | Site |
 | Prêmios | Currículo Indeed | ACM ICPC, Fase Final Brasileira (2009); Destaque Acadêmico (jun/2011 e nov/2008) | Site e LinkedIn |
-| Links | Currículo Indeed | Este site, LinkedIn e GitHub | Links do site |
+| Links | Currículo Indeed | LinkedIn e GitHub, sem o link deste site, por decisão do titular | Links do site |
 | Preferências de vagas | Glassdoor ("Preferências de vagas") ou Indeed ("Preferências") | Preenchidas com o titular (valores não registrados aqui) | Titular |
 | Visibilidade para recrutadores e empresas bloqueadas | Glassdoor ("Busca de vagas") ou Indeed (status do recrutamento) | Definidas pelo titular (valores não registrados aqui) | Titular |
 | Telefone | Currículo Indeed | Preenchido (valor não registrado aqui) | |
@@ -201,6 +203,7 @@ Perfil de música, não de carreira. Não tem link no site.
 | Seção | Conteúdo | Origem |
 | --- | --- | --- |
 | Bio | Texto curto em inglês, em 3ª pessoa: guitarrista baseado em Belo Horizonte; em 2011 passou a publicar faixas instrumentais, que ganharam letras e melodias de voz do cantor inglês Johnny Gray (Neder & Gray); gravação à distância (guitarras e baixo em Belo Horizonte, vozes em Leeds); rock e hard rock dos anos 1970; influências Gary Moore, Steve Vai, Joe Satriani e Zakk Wylde | Seção "Music" do site ([`en/index.html`](../en/index.html)) |
+| Links | Este site (mantido por decisão do titular) e perfis de música e redes sociais | Titular |
 
 ### Como atualizar
 
@@ -211,7 +214,7 @@ Perfil de música, não de carreira. Não tem link no site.
 
 Referenciados pelo site, mas sem edições registradas até agora:
 
-- **GitHub:** https://github.com/matheusneder (repositórios citados na seção "Projetos").
+- **GitHub:** https://github.com/matheusneder (repositórios citados na seção "Projetos"). O campo URL e o README do perfil têm link para este site, mantido por decisão do titular.
 - **Spotify:** perfil de artista Matheus Neder (seção "Música").
 - **YouTube:** canal Neder & Gray (seção "Música").
 
@@ -233,3 +236,4 @@ Referenciados pelo site, mas sem edições registradas até agora:
 | 2026-12-17 | LinkedIn | Título da versão em inglês, que estava em português, devolvido para "Software Engineering and Architecture Specialist". [Detalhes](social-history/linkedin.md) |
 | 2026-12-17 | MyGreenhouse | Sobrenome mantido como "Neder", por decisão do titular |
 | 2026-12-17 | Todos, menos o SoundCloud | Conferência cruzada de cargos, empresas, períodos e verbos entre o site, os currículos e os portais, que fecha o [plano de ajustes do currículo](https://github.com/matheusneder/matheusneder.github.io/blob/186f2a47fe9f19cf2e7152c7a4dcb3bcdd5f2cdf/docs/plano-ajustes-curriculo.md). Os textos dos cinco cargos principais estão iguais aos do site; o que ainda difere está nas divergências conhecidas de cada portal |
+| 2026-12-18 | LinkedIn, MyGreenhouse, Glassdoor e Indeed | Link para este site retirado dos perfis e dos currículos; no MyGreenhouse, também foi enviado o PDF em inglês sem o link. Mantido no SoundCloud e no GitHub, por decisão do titular (no GitHub, o campo URL chegou a ser apagado e foi devolvido em seguida). Detalhes: [LinkedIn](social-history/linkedin.md), [MyGreenhouse](social-history/mygreenhouse.md), [Glassdoor e Indeed](social-history/glassdoor-indeed.md) |
