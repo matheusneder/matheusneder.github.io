@@ -1,3 +1,5 @@
+<meta name="robots" content="noindex">
+
 # Escavador: histórico de edições
 
 Perfil https://matheusneder.escavador.com/, em português. Só o "Histórico profissional" é editado à mão; o resto vem do Currículo Lattes. Estado atual, conteúdo mantido e cuidados de edição em [`perfis.md`](../perfis.md#escavador); formato das entradas e regras em [`README.md`](README.md).

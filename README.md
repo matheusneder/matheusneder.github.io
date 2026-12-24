@@ -1,3 +1,5 @@
+<meta name="robots" content="noindex">
+
 # matheusneder.com
 
 Site pessoal e profissional de **Matheus Neder** (Matheus Villela Neder Issa): portfólio e extensão do currículo, em português do Brasil e inglês.

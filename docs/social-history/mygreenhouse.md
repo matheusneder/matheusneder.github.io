@@ -1,3 +1,5 @@
+<meta name="robots" content="noindex">
+
 # MyGreenhouse: histórico de edições
 
 Perfil https://my.greenhouse.io/profile, em inglês. Estado atual, conteúdo mantido e cuidados de edição em [`perfis.md`](../perfis.md#mygreenhouse); formato das entradas e regras em [`README.md`](README.md).

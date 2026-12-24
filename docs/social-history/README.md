@@ -1,3 +1,5 @@
+<meta name="robots" content="noindex">
+
 # Histórico de edições nos perfis
 
 Registro de cada edição feita nos perfis descritos em [`../perfis.md`](../perfis.md), com o texto de antes e o de depois, para que qualquer mudança possa ser desfeita.

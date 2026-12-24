@@ -1,3 +1,5 @@
+<meta name="robots" content="noindex">
+
 # LinkedIn: histórico de edições
 
 Perfil https://www.linkedin.com/in/matheus-neder-66b16a16/, em português (principal) e inglês (secundário). Indique o idioma de cada campo editado. Estado atual, conteúdo mantido e cuidados de edição em [`perfis.md`](../perfis.md#linkedin); formato das entradas e regras em [`README.md`](README.md).
