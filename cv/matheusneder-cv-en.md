@@ -66,9 +66,9 @@ Technologies: AWS, microservices, enterprise architecture, mainframe modernizati
 
 Led the solutions architecture team at Olé Consignado, then a Santander subsidiary, working on infrastructure modernization and technical decisions for the payroll-loan business.
 
+- Defined reference architectures and set up a code review process, with manual and automated reviews and minimum test coverage. The teams' deliveries became more reliable, and incidents, once a daily occurrence, became less and less frequent.
 - Helped roll out one of Belo Horizonte's first on-premises Kubernetes clusters.
 - Redesigned the commission services on Kafka messaging, making them easier to scale and trace.
-- Set up a development process with regular code reviews and minimum test coverage, reducing rework.
 - Gave internal training sessions and talks on software engineering, architecture and DevOps.
 
 Technologies: Kubernetes, Apache Kafka, .NET, microservices, DevOps.

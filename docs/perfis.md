@@ -18,7 +18,7 @@ Registro dos perfis mantidos em nome de Matheus Neder fora deste site: o que cad
 - **Autoria:** o titular conduziu estas quatro conquistas, então o verbo é o forte em todos os lugares (site, currículos e portais), nunca "participou" nem "helped":
   - Itaú Unibanco, arquitetura de oferta de crédito: "Reformulou" / "Redesigned";
   - Olé Consignado, serviços de comissionamento: "Reformulou" / "Redesigned";
-  - Olé Consignado, processo com revisão de código e testes: "Definiu" / "Set up";
+  - Olé Consignado, arquiteturas de referência e processo de revisão de código: "Definiu" / "Defined" e "Set up". É a principal conquista desse cargo, segundo o titular, e vem como primeiro tópico. O texto do resultado foi definido por ele (2026-12-24);
   - Banco Mercantil, tecnologias de código aberto: "Adotou" / "Adopted".
 - **Períodos** dos quatro cargos mais recentes, confirmados pelo titular: Olé Consignado, jun 2017 a abr 2021; Itaú Unibanco, abr 2021 a out 2021; Banco Mercantil, nov 2021 a set 2024; TOTVS, desde out 2024. Os anteriores têm só o ano.
 - Quando o portal tem versões em português e inglês, as duas devem dizer a mesma coisa.
@@ -28,11 +28,11 @@ Registro dos perfis mantidos em nome de Matheus Neder fora deste site: o que cad
 
 | Portal | Endereço | Idiomas | Última atualização |
 | --- | --- | --- | --- |
-| LinkedIn | https://www.linkedin.com/in/matheus-neder-66b16a16/ | Português (perfil principal) e inglês (perfil secundário) | 2026-12-18 |
-| MyGreenhouse | https://my.greenhouse.io/profile | Inglês | 2026-12-18 |
-| Glassdoor | https://www.glassdoor.com.br/member/profile | Português | 2026-12-18 |
-| Indeed | https://profile.indeed.com/ | Português | 2026-12-18 |
-| Escavador | https://matheusneder.escavador.com/ | Português | 2026-12-17 |
+| LinkedIn | https://www.linkedin.com/in/matheus-neder-66b16a16/ | Português (perfil principal) e inglês (perfil secundário) | 2026-12-24 |
+| MyGreenhouse | https://my.greenhouse.io/profile | Inglês | 2026-12-24 |
+| Glassdoor | https://www.glassdoor.com.br/member/profile | Português | 2026-12-24 |
+| Indeed | https://profile.indeed.com/ | Português | 2026-12-24 |
+| Escavador | https://matheusneder.escavador.com/ | Português | 2026-12-24 |
 | SoundCloud | (endereço a registrar) | Inglês | 2026-11-28 |
 
 Glassdoor e Indeed são da mesma empresa e compartilham o perfil: o que é editado em um aparece no outro (veja [Glassdoor e Indeed](#glassdoor-e-indeed)).
@@ -241,3 +241,4 @@ Referenciados pelo site, mas sem edições registradas até agora:
 | 2026-12-18 | LinkedIn, MyGreenhouse, Glassdoor e Indeed | Link para este site retirado dos perfis e dos currículos; no MyGreenhouse, também foi enviado o PDF em inglês sem o link. Mantido no SoundCloud e no GitHub, por decisão do titular (no GitHub, o campo URL chegou a ser apagado e foi devolvido em seguida). Detalhes: [LinkedIn](social-history/linkedin.md), [MyGreenhouse](social-history/mygreenhouse.md), [Glassdoor e Indeed](social-history/glassdoor-indeed.md) |
 | 2026-12-18 | LinkedIn, MyGreenhouse, Glassdoor e Indeed | "Mais de 20 anos" virou "desde 2003" nos resumos, como no site e nos currículos; no MyGreenhouse, também foi enviado o novo PDF em inglês. O Escavador não citava o tempo no que é editado à mão. Detalhes: [LinkedIn](social-history/linkedin.md), [MyGreenhouse](social-history/mygreenhouse.md), [Glassdoor e Indeed](social-history/glassdoor-indeed.md) |
 | 2026-12-18 | LinkedIn, MyGreenhouse, Glassdoor e Indeed | "Boa parte desse tempo em grandes bancos" virou "sete anos de experiência no setor bancário, entre 2017 e 2024" nos resumos e nos currículos, com texto do titular; novo PDF em inglês no MyGreenhouse. Detalhes: [LinkedIn](social-history/linkedin.md), [MyGreenhouse](social-history/mygreenhouse.md), [Glassdoor e Indeed](social-history/glassdoor-indeed.md) |
+| 2026-12-24 | LinkedIn, MyGreenhouse, Glassdoor, Indeed e Escavador | No Olé Consignado, as arquiteturas de referência e o processo de revisão de código, com o resultado, viraram o primeiro tópico do cargo, como no site e nos currículos; também citados no Sobre do LinkedIn (PT e EN). Novo PDF em inglês no MyGreenhouse. Detalhes: [LinkedIn](social-history/linkedin.md), [MyGreenhouse](social-history/mygreenhouse.md), [Glassdoor e Indeed](social-history/glassdoor-indeed.md), [Escavador](social-history/escavador.md) |

@@ -66,9 +66,9 @@ Tecnologias: AWS, microsserviços, arquitetura corporativa, modernização de ma
 
 Liderei a equipe de arquitetura de soluções do Olé Consignado, então subsidiária do Santander, na modernização da infraestrutura e nas decisões técnicas da área de empréstimos consignados.
 
+- Defini arquiteturas de referência e um processo de revisão de código, com revisões manuais e automatizadas e cobertura mínima de testes. As entregas das equipes ficaram mais confiáveis, e os incidentes, antes diários, tornaram-se cada vez mais pontuais.
 - Participei da implantação de um dos primeiros clusters Kubernetes on-premises de Belo Horizonte.
 - Reformulei o comissionamento com mensageria no Kafka, que ficou mais fácil de escalar e rastrear.
-- Defini um processo com revisões regulares de código e cobertura mínima de testes, reduzindo o retrabalho.
 - Ministrei treinamentos e apresentações internas sobre engenharia de software, arquitetura e DevOps.
 
 Tecnologias: Kubernetes, Apache Kafka, .NET, microsserviços, DevOps.
