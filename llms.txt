@@ -1,6 +1,6 @@
 # Matheus Neder
 
-> Personal and professional site of Matheus Neder (full name Matheus Villela Neder Issa), a computer engineer based in Belo Horizonte, Brazil, with more than 20 years of experience in software development, solutions architecture and cloud. He is a Software Engineering Specialist at TOTVS (TOTVS Cloud) and previously designed mainframe-to-cloud architectures at Brazilian banks. The site is his portfolio and an extension of his CV, in English and Brazilian Portuguese.
+> Personal and professional site of Matheus Neder (full name Matheus Villela Neder Issa), a computer engineer based in Belo Horizonte, Brazil, who has worked in software since 2003, from development to solutions architecture and cloud. He is a Software Engineering Specialist at TOTVS (TOTVS Cloud) and previously designed mainframe-to-cloud architectures at Brazilian banks. The site is his portfolio and an extension of his CV, in English and Brazilian Portuguese.
 
 The site has one page per language, with the same content in the same order: `/en/` (English) and `/pt-br/` (Brazilian Portuguese). Each page is a single HTML document whose sections are reachable by anchors. The root URL `/` only redirects to one of the two languages. There are no Markdown versions of the pages, but his two-page CV is available in Markdown in both languages (see "CV" below). The facts below summarize the pages. If the facts or the CVs differ from the pages, the pages are authoritative.
 

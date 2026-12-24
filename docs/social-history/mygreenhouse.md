@@ -6,6 +6,92 @@ Edições mais recentes no topo. As edições de 2026-11-25 e 2026-11-26 estão 
 
 <!-- Novas entradas logo abaixo desta linha. -->
 
+## 2026-12-18: Sete anos no setor bancário
+
+- **Motivo:** texto definido pelo titular para dizer o período nos bancos, no lugar de "boa parte desse tempo" (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
+- **Campos:** About you; Resume. Nenhum outro campo do perfil mudou com o envio do PDF.
+
+### About you
+
+**Estado anterior**
+
+```text
+Matheus Neder is a computer engineer working in software since 2003, from development to solutions architecture, much of that time at Brazilian banks: Itaú Unibanco, Santander (Olé Consignado) and Banco Mercantil. He designed architectures to move mainframe systems to the public cloud in stages, without interrupting services. He works with distributed and event-driven systems, Kubernetes, Kafka, AWS and GCP, and has led and mentored teams. Now at TOTVS, he applies AI to software engineering.
+```
+
+**O que mudou:** a mesma mudança do LinkedIn. Para caber nos 500 caracteres (ficou com 494), saiu "from development to solutions architecture".
+
+**Estado final**
+
+```text
+Matheus Neder is a computer engineer. He has worked in technology since 2003, including seven years in the banking sector, from 2017 to 2024, at institutions such as Santander, Itaú Unibanco and Banco Mercantil. He designed architectures to move mainframe systems to the public cloud in stages, without interrupting services. He works with distributed and event-driven systems, Kubernetes, Kafka, AWS and GCP, and has led and mentored teams. Now at TOTVS, he applies AI to software engineering.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
+### Resume
+
+**Estado anterior**
+
+```text
+matheusneder-cv-en.pdf, com o resumo começando por:
+Computer engineer working in software since 2003, from development to solutions architecture, much of that time at Brazilian banks: Itaú Unibanco, Santander (Olé Consignado) and Banco Mercantil.
+```
+
+**O que mudou:** trocado pelo PDF gerado do currículo com a nova frase. O resto do texto é o mesmo.
+
+**Estado final**
+
+```text
+matheusneder-cv-en.pdf, com o resumo começando por:
+Computer engineer working in technology since 2003, including seven years in the banking sector, from 2017 to 2024, at institutions such as Santander, Itaú Unibanco and Banco Mercantil.
+```
+
+**Para desfazer:** voltar a frase anterior em `cv/matheusneder-cv-en.md`, gerar o PDF com `scripts/build_cv.py` e enviar de novo.
+
+## 2026-12-18: Tempo de experiência em forma de data
+
+- **Motivo:** a pedido do titular, trocar "mais de 20 anos" por uma forma mais discreta, como no site e nos currículos (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
+- **Campos:** About you; Resume.
+
+### About you
+
+**Estado anterior**
+
+```text
+Matheus Neder is a computer engineer with 20+ years in software development and solutions architecture, much of it at Brazilian banks: Itaú Unibanco, Santander (Olé Consignado) and Banco Mercantil. He designed architectures to move mainframe systems to the public cloud in stages, without interrupting services. He works with distributed and event-driven systems, Kubernetes, Kafka, AWS and GCP, and has led and mentored teams. Now at TOTVS, he applies AI to software engineering.
+```
+
+**O que mudou:** na primeira frase, a contagem de anos virou "since 2003" (496 de 500 caracteres). O resto não mudou.
+
+**Estado final**
+
+```text
+Matheus Neder is a computer engineer working in software since 2003, from development to solutions architecture, much of that time at Brazilian banks: Itaú Unibanco, Santander (Olé Consignado) and Banco Mercantil. He designed architectures to move mainframe systems to the public cloud in stages, without interrupting services. He works with distributed and event-driven systems, Kubernetes, Kafka, AWS and GCP, and has led and mentored teams. Now at TOTVS, he applies AI to software engineering.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
+### Resume
+
+**Estado anterior**
+
+```text
+matheusneder-cv-en.pdf (duas páginas, com "20+ years" no resumo)
+```
+
+**O que mudou:** trocado pelo PDF gerado do currículo com a nova frase de abertura. O resto do texto é o mesmo.
+
+**Estado final**
+
+```text
+matheusneder-cv-en.pdf (duas páginas, com "since 2003" no resumo)
+```
+
+**Para desfazer:** gerar o PDF a partir de `cv/matheusneder-cv-en.md` no commit 1f19f3a com `scripts/build_cv.py` e enviar de novo.
+
+A janela fechou sozinha no fim do envio, sem clicar em "Save", e nenhum outro campo do perfil mudou.
+
 ## 2026-12-18: Link do site retirado
 
 - **Motivo:** decisão do titular de não divulgar o link do site nos perfis de carreira e nos currículos (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
