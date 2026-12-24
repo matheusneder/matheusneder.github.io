@@ -8,6 +8,43 @@ Edições mais recentes no topo. As edições de 2026-11-25 e 2026-11-26 estão 
 
 <!-- Novas entradas logo abaixo desta linha. -->
 
+## 2026-12-24: Arquiteturas de referência e revisão de código
+
+- **Motivo:** o titular apontou como maior conquista no Olé Consignado as arquiteturas de referência e o processo de revisão de código; o texto novo foi escolhido por ele (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
+- **Campos:** Experiência profissional (Banco Olé Consignado), editada no Currículo Indeed; o Glassdoor mostrou o mesmo texto logo depois.
+
+### Experiência: Arquiteto de Soluções, Banco Olé Consignado (Santander Brasil)
+
+**Estado anterior**
+
+```text
+Matheus liderou a equipe de arquitetura de soluções do Olé Consignado, então subsidiária do Santander. O trabalho envolvia modernizar a infraestrutura e orientar as decisões técnicas da área de empréstimos consignados.
+
+• Participou da implantação e adoção de um dos primeiros clusters Kubernetes on-premises de Belo Horizonte, para executar microsserviços e apoiar práticas DevOps.
+• Reformulou os serviços de comissionamento com comunicação assíncrona via Apache Kafka, permitindo escalar o processamento e rastrear as operações.
+• Definiu um processo de desenvolvimento com revisão de código e cobertura mínima de testes automatizados, reduzindo retrabalho.
+• Ministrou treinamentos e apresentações internas sobre engenharia de software, arquitetura e DevOps.
+
+Tecnologias e práticas: Kubernetes, Apache Kafka, .NET, DevOps e microsserviços.
+```
+
+**O que mudou:** o tópico sobre revisão de código passou a ser o primeiro e ganhou as arquiteturas de referência, as revisões manuais e automatizadas e o resultado, no lugar de "reduzindo retrabalho". O resto não mudou.
+
+**Estado final**
+
+```text
+Matheus liderou a equipe de arquitetura de soluções do Olé Consignado, então subsidiária do Santander. O trabalho envolvia modernizar a infraestrutura e orientar as decisões técnicas da área de empréstimos consignados.
+
+• Definiu arquiteturas de referência e um processo de revisão de código, com revisões manuais e automatizadas e cobertura mínima de testes. As entregas das equipes ficaram mais confiáveis, e os incidentes, antes diários, tornaram-se cada vez mais pontuais.
+• Participou da implantação e adoção de um dos primeiros clusters Kubernetes on-premises de Belo Horizonte, para executar microsserviços e apoiar práticas DevOps.
+• Reformulou os serviços de comissionamento com comunicação assíncrona via Apache Kafka, permitindo escalar o processamento e rastrear as operações.
+• Ministrou treinamentos e apresentações internas sobre engenharia de software, arquitetura e DevOps.
+
+Tecnologias e práticas: Kubernetes, Apache Kafka, .NET, DevOps e microsserviços.
+```
+
+**Para desfazer:** trocar o texto de cada tópico. Os marcadores são uma lista do editor do portal: ao colar o texto inteiro, recrie a lista.
+
 ## 2026-12-18: Sete anos no setor bancário
 
 - **Motivo:** texto definido pelo titular para dizer o período nos bancos, no lugar de "boa parte desse tempo" (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).

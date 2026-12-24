@@ -8,6 +8,63 @@ Edições mais recentes no topo. As edições de 2026-11-25 e 2026-11-26 estão 
 
 <!-- Novas entradas logo abaixo desta linha. -->
 
+## 2026-12-24: Arquiteturas de referência e revisão de código
+
+- **Motivo:** o titular apontou como maior conquista no Olé Consignado as arquiteturas de referência e o processo de revisão de código; o texto novo foi escolhido por ele (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
+- **Campos:** Employment (Banco Olé Consignado); Resume. Nenhum outro campo do perfil mudou com o envio do PDF.
+
+### Employment: Solutions Architect, Banco Olé Consignado (Santander Brasil)
+
+**Estado anterior**
+
+```text
+Matheus led the solutions architecture team at Olé Consignado, then a Santander subsidiary. The team worked on modernizing the bank's infrastructure and made technical decisions for its payroll-loan systems.
+
+• Helped roll out one of the first on-premises Kubernetes clusters in Belo Horizonte to support microservices and DevOps practices.
+• Redesigned the bank's commission services to communicate asynchronously through Apache Kafka, making them easier to scale and trace.
+• Set up regular code reviews and automated tests with a minimum coverage requirement, reducing rework.
+• Gave internal training sessions and talks on software engineering, architecture and DevOps.
+
+Technologies and practices: Kubernetes, Apache Kafka, .NET, DevOps and microservices.
+```
+
+**O que mudou:** o tópico sobre revisão de código passou a ser o primeiro e ganhou as arquiteturas de referência, as revisões manuais e automatizadas e o resultado, no lugar de "reducing rework". O resto não mudou.
+
+**Estado final**
+
+```text
+Matheus led the solutions architecture team at Olé Consignado, then a Santander subsidiary. The team worked on modernizing the bank's infrastructure and made technical decisions for its payroll-loan systems.
+
+• Defined reference architectures and set up a code review process, with manual and automated reviews and minimum test coverage. The teams' deliveries became more reliable, and incidents, once a daily occurrence, became less and less frequent.
+• Helped roll out one of the first on-premises Kubernetes clusters in Belo Horizonte to support microservices and DevOps practices.
+• Redesigned the bank's commission services to communicate asynchronously through Apache Kafka, making them easier to scale and trace.
+• Gave internal training sessions and talks on software engineering, architecture and DevOps.
+
+Technologies and practices: Kubernetes, Apache Kafka, .NET, DevOps and microservices.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
+### Resume
+
+**Estado anterior**
+
+```text
+matheusneder-cv-en.pdf, com este tópico no Olé Consignado:
+Set up a development process with regular code reviews and minimum test coverage, reducing rework.
+```
+
+**O que mudou:** trocado pelo PDF gerado do currículo com o novo tópico, agora o primeiro do cargo. O resto do texto é o mesmo.
+
+**Estado final**
+
+```text
+matheusneder-cv-en.pdf, com este tópico no Olé Consignado:
+Defined reference architectures and set up a code review process, with manual and automated reviews and minimum test coverage. The teams' deliveries became more reliable, and incidents, once a daily occurrence, became less and less frequent.
+```
+
+**Para desfazer:** voltar o tópico anterior em `cv/matheusneder-cv-en.md`, gerar o PDF com `scripts/build_cv.py` e enviar de novo.
+
 ## 2026-12-18: Sete anos no setor bancário
 
 - **Motivo:** texto definido pelo titular para dizer o período nos bancos, no lugar de "boa parte desse tempo" (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).

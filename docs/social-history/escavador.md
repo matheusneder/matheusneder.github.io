@@ -8,6 +8,29 @@ Edições mais recentes no topo. A edição de 2026-12-01 está resumida no hist
 
 <!-- Novas entradas logo abaixo desta linha. -->
 
+## 2026-12-24: Arquiteturas de referência e revisão de código
+
+- **Motivo:** o titular apontou como maior conquista no Olé Consignado as arquiteturas de referência e o processo de revisão de código; o texto novo foi escolhido por ele (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
+- **Campos:** Histórico profissional (Banco Olé Consignado / Santander Brasil).
+
+### Arquiteto de Soluções, Banco Olé Consignado / Santander Brasil
+
+**Estado anterior**
+
+```text
+Liderou a equipe de arquitetura de soluções do Olé Consignado, então subsidiária do Santander. O trabalho envolvia modernizar a infraestrutura e orientar as decisões técnicas da área de empréstimos consignados. Participou da implantação e adoção de um dos primeiros clusters Kubernetes on-premises de Belo Horizonte, para executar microsserviços e apoiar práticas DevOps. Reformulou os serviços de comissionamento com comunicação assíncrona via Apache Kafka, permitindo escalar o processamento e rastrear as operações. Definiu um processo de desenvolvimento com revisão de código e cobertura mínima de testes automatizados, reduzindo retrabalho, e ministrou treinamentos e apresentações internas sobre engenharia de software, arquitetura e DevOps. Tecnologias: Kubernetes, Apache Kafka, .NET, DevOps e microsserviços.
+```
+
+**O que mudou:** a frase sobre revisão de código veio para antes da do Kubernetes e ganhou as arquiteturas de referência, as revisões manuais e automatizadas e o resultado, no lugar de "reduzindo retrabalho". A dos treinamentos ficou separada.
+
+**Estado final**
+
+```text
+Liderou a equipe de arquitetura de soluções do Olé Consignado, então subsidiária do Santander. O trabalho envolvia modernizar a infraestrutura e orientar as decisões técnicas da área de empréstimos consignados. Definiu arquiteturas de referência e um processo de revisão de código, com revisões manuais e automatizadas e cobertura mínima de testes. As entregas das equipes ficaram mais confiáveis, e os incidentes, antes diários, tornaram-se cada vez mais pontuais. Participou da implantação e adoção de um dos primeiros clusters Kubernetes on-premises de Belo Horizonte, para executar microsserviços e apoiar práticas DevOps. Reformulou os serviços de comissionamento com comunicação assíncrona via Apache Kafka, permitindo escalar o processamento e rastrear as operações. Ministrou treinamentos e apresentações internas sobre engenharia de software, arquitetura e DevOps. Tecnologias: Kubernetes, Apache Kafka, .NET, DevOps e microsserviços.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
 ## 2026-12-17: Verbos de autoria e AHMG
 
 - **Motivo:** etapa 2 do plano de ajustes do currículo (alinhar o perfil ao site e ao currículo de duas páginas).

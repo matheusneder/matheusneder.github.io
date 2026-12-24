@@ -8,6 +8,171 @@ Edições mais recentes no topo. As edições de 2026-11-24 a 2026-11-26 estão 
 
 <!-- Novas entradas logo abaixo desta linha. -->
 
+## 2026-12-24: Arquiteturas de referência e revisão de código
+
+- **Motivo:** o titular apontou como maior conquista no Olé Consignado as arquiteturas de referência e o processo de revisão de código; o texto novo foi escolhido por ele (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
+- **Campos:** Sobre (PT e EN); Experiência: Olé Consignado / Santander Brasil (PT e EN). "Notificar a rede" estava desativado.
+
+### Sobre (português)
+
+**Estado anterior**
+
+```text
+Matheus Neder é engenheiro de computação, especialista em engenharia e arquitetura de software. Atua na área de tecnologia desde 2003, com sete anos de experiência no setor bancário, entre 2017 e 2024, em instituições como Santander, Itaú Unibanco e Banco Mercantil. Seu trabalho vai da migração de sistemas de mainframe para a nuvem a soluções que aplicam inteligência artificial à engenharia de software.
+
+Formado em Engenharia de Computação pela PUC Minas, começou a trabalhar com software em 2003, desenvolvendo sites e administrando servidores Linux como autônomo. Depois vieram o desenvolvimento de produtos e a arquitetura de soluções, com vários anos no setor financeiro, lidando com os requisitos de segurança, confiabilidade e governança dos bancos.
+
+Nesse período, definiu arquiteturas para migrar sistemas de mainframe para a nuvem aos poucos, mantendo os serviços em operação. No Olé Consignado, participou da adoção de um dos primeiros clusters Kubernetes on-premises de Belo Horizonte e reformulou os serviços de comissionamento com Apache Kafka.
+
+Nas decisões de arquitetura, considera o desempenho, o custo, a capacidade de crescer e a integração com o que já existe. Também acompanha o dia a dia das equipes, tanto nas tarefas de rotina quanto na resolução de incidentes. Tem experiência com equipes de diferentes áreas, inclusive remotas, e com liderança técnica, mentoria e revisão de práticas de desenvolvimento.
+
+Principais áreas de trabalho:
+• Arquitetura de soluções e modernização de sistemas legados
+• Sistemas distribuídos e arquiteturas orientadas a eventos
+• Cloud (AWS, GCP, Azure), Kubernetes e infraestrutura como código
+• Inteligência artificial aplicada à engenharia de software
+• Práticas de engenharia: DDD, TDD e, mais recentemente, SDD
+
+Tecnologias com que trabalha: C#/.NET, Java, Go, C/C++, Python, Apache Kafka, Kubernetes, Terraform, Linux, SQL Server, PostgreSQL, Oracle e ferramentas de IA como o Claude Code.
+```
+
+**O que mudou:** no terceiro parágrafo, o trecho sobre o Olé Consignado começa pelas arquiteturas de referência e pelo processo de revisão de código. O resto não mudou.
+
+**Estado final**
+
+```text
+Matheus Neder é engenheiro de computação, especialista em engenharia e arquitetura de software. Atua na área de tecnologia desde 2003, com sete anos de experiência no setor bancário, entre 2017 e 2024, em instituições como Santander, Itaú Unibanco e Banco Mercantil. Seu trabalho vai da migração de sistemas de mainframe para a nuvem a soluções que aplicam inteligência artificial à engenharia de software.
+
+Formado em Engenharia de Computação pela PUC Minas, começou a trabalhar com software em 2003, desenvolvendo sites e administrando servidores Linux como autônomo. Depois vieram o desenvolvimento de produtos e a arquitetura de soluções, com vários anos no setor financeiro, lidando com os requisitos de segurança, confiabilidade e governança dos bancos.
+
+Nesse período, definiu arquiteturas para migrar sistemas de mainframe para a nuvem aos poucos, mantendo os serviços em operação. No Olé Consignado, definiu arquiteturas de referência e um processo de revisão de código que tornaram as entregas das equipes mais confiáveis. Também participou da adoção de um dos primeiros clusters Kubernetes on-premises de Belo Horizonte e reformulou os serviços de comissionamento com Apache Kafka.
+
+Nas decisões de arquitetura, considera o desempenho, o custo, a capacidade de crescer e a integração com o que já existe. Também acompanha o dia a dia das equipes, tanto nas tarefas de rotina quanto na resolução de incidentes. Tem experiência com equipes de diferentes áreas, inclusive remotas, e com liderança técnica, mentoria e revisão de práticas de desenvolvimento.
+
+Principais áreas de trabalho:
+• Arquitetura de soluções e modernização de sistemas legados
+• Sistemas distribuídos e arquiteturas orientadas a eventos
+• Cloud (AWS, GCP, Azure), Kubernetes e infraestrutura como código
+• Inteligência artificial aplicada à engenharia de software
+• Práticas de engenharia: DDD, TDD e, mais recentemente, SDD
+
+Tecnologias com que trabalha: C#/.NET, Java, Go, C/C++, Python, Apache Kafka, Kubernetes, Terraform, Linux, SQL Server, PostgreSQL, Oracle e ferramentas de IA como o Claude Code.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
+### Sobre (inglês)
+
+**Estado anterior**
+
+```text
+Matheus Neder is a computer engineer specializing in software engineering and architecture. He has worked in technology since 2003, including seven years in the banking sector, from 2017 to 2024, at institutions such as Santander, Itaú Unibanco and Banco Mercantil. His work ranges from moving mainframe systems to the cloud to developing solutions that apply artificial intelligence to software engineering.
+
+He has a degree in Computer Engineering from PUC Minas in Brazil. He started working in software in 2003 as a freelance web developer and Linux systems administrator. Since then, he has worked in product development, software engineering and solutions architecture, dealing with the security, reliability and governance requirements of banks.
+
+At those banks, he designed architectures for moving mainframe systems to the cloud while keeping existing services running. At Olé Consignado, he also helped introduce one of the first on-premises Kubernetes clusters in Belo Horizonte, and he redesigned the commission services to use asynchronous messaging with Apache Kafka.
+
+His work involves decisions about performance, growth, integration and cost, as well as the day-to-day problems of keeping systems running. He has led technical teams, mentored developers and worked with colleagues across disciplines and locations.
+
+Main areas of work:
+• Solutions architecture and legacy modernization
+• Distributed systems and event-driven architectures
+• Cloud (AWS, GCP, Azure), Kubernetes and infrastructure as code
+• Artificial intelligence applied to software engineering
+• Engineering practices: DDD, TDD and, more recently, SDD
+
+Technologies he works with: C#/.NET, Java, Go, C/C++, Python, Apache Kafka, Kubernetes, Terraform, Linux, SQL Server, PostgreSQL, Oracle and AI tools such as Claude Code.
+```
+
+**O que mudou:** no terceiro parágrafo, o trecho sobre o Olé Consignado começa pelas arquiteturas de referência e pelo processo de revisão de código. O resto não mudou.
+
+**Estado final**
+
+```text
+Matheus Neder is a computer engineer specializing in software engineering and architecture. He has worked in technology since 2003, including seven years in the banking sector, from 2017 to 2024, at institutions such as Santander, Itaú Unibanco and Banco Mercantil. His work ranges from moving mainframe systems to the cloud to developing solutions that apply artificial intelligence to software engineering.
+
+He has a degree in Computer Engineering from PUC Minas in Brazil. He started working in software in 2003 as a freelance web developer and Linux systems administrator. Since then, he has worked in product development, software engineering and solutions architecture, dealing with the security, reliability and governance requirements of banks.
+
+At those banks, he designed architectures for moving mainframe systems to the cloud while keeping existing services running. At Olé Consignado, he defined reference architectures and set up a code review process that made the teams' deliveries more reliable. He also helped introduce one of the first on-premises Kubernetes clusters in Belo Horizonte and redesigned the commission services to use asynchronous messaging with Apache Kafka.
+
+His work involves decisions about performance, growth, integration and cost, as well as the day-to-day problems of keeping systems running. He has led technical teams, mentored developers and worked with colleagues across disciplines and locations.
+
+Main areas of work:
+• Solutions architecture and legacy modernization
+• Distributed systems and event-driven architectures
+• Cloud (AWS, GCP, Azure), Kubernetes and infrastructure as code
+• Artificial intelligence applied to software engineering
+• Engineering practices: DDD, TDD and, more recently, SDD
+
+Technologies he works with: C#/.NET, Java, Go, C/C++, Python, Apache Kafka, Kubernetes, Terraform, Linux, SQL Server, PostgreSQL, Oracle and AI tools such as Claude Code.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
+### Experiência: Arquiteto de Soluções, Olé Consignado / Santander Brasil (português)
+
+**Estado anterior**
+
+```text
+Matheus liderou a equipe de arquitetura de soluções do Olé Consignado, então subsidiária do Santander. O trabalho envolvia modernizar a infraestrutura e orientar as decisões técnicas da área de empréstimos consignados.
+
+• Participou da implantação e adoção de um dos primeiros clusters Kubernetes on-premises de Belo Horizonte, para executar microsserviços e apoiar práticas DevOps.
+• Reformulou os serviços de comissionamento com comunicação assíncrona via Apache Kafka, permitindo escalar o processamento e rastrear as operações.
+• Definiu um processo de desenvolvimento com revisão de código e cobertura mínima de testes automatizados, reduzindo retrabalho.
+• Ministrou treinamentos e apresentações internas sobre engenharia de software, arquitetura e DevOps.
+
+Tecnologias e práticas: Kubernetes, Apache Kafka, .NET, DevOps e microsserviços.
+```
+
+**O que mudou:** o tópico sobre revisão de código passou a ser o primeiro e ganhou as arquiteturas de referência, as revisões manuais e automatizadas e o resultado, no lugar de "reduzindo retrabalho". O resto não mudou.
+
+**Estado final**
+
+```text
+Matheus liderou a equipe de arquitetura de soluções do Olé Consignado, então subsidiária do Santander. O trabalho envolvia modernizar a infraestrutura e orientar as decisões técnicas da área de empréstimos consignados.
+
+• Definiu arquiteturas de referência e um processo de revisão de código, com revisões manuais e automatizadas e cobertura mínima de testes. As entregas das equipes ficaram mais confiáveis, e os incidentes, antes diários, tornaram-se cada vez mais pontuais.
+• Participou da implantação e adoção de um dos primeiros clusters Kubernetes on-premises de Belo Horizonte, para executar microsserviços e apoiar práticas DevOps.
+• Reformulou os serviços de comissionamento com comunicação assíncrona via Apache Kafka, permitindo escalar o processamento e rastrear as operações.
+• Ministrou treinamentos e apresentações internas sobre engenharia de software, arquitetura e DevOps.
+
+Tecnologias e práticas: Kubernetes, Apache Kafka, .NET, DevOps e microsserviços.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
+### Experiência: Solutions Architect, Olé Consignado / Santander Brasil (inglês)
+
+**Estado anterior**
+
+```text
+Matheus led the solutions architecture team at Olé Consignado, then a Santander subsidiary. The team worked on modernizing the bank's infrastructure and made technical decisions for its payroll-loan systems.
+
+• Helped roll out one of the first on-premises Kubernetes clusters in Belo Horizonte to support microservices and DevOps practices.
+• Redesigned the bank's commission services to communicate asynchronously through Apache Kafka, making them easier to scale and trace.
+• Set up regular code reviews and automated tests with a minimum coverage requirement, reducing rework.
+• Gave internal training sessions and talks on software engineering, architecture and DevOps.
+
+Technologies and practices: Kubernetes, Apache Kafka, .NET, DevOps and microservices.
+```
+
+**O que mudou:** o tópico sobre revisão de código passou a ser o primeiro e ganhou as arquiteturas de referência, as revisões manuais e automatizadas e o resultado, no lugar de "reducing rework". O resto não mudou.
+
+**Estado final**
+
+```text
+Matheus led the solutions architecture team at Olé Consignado, then a Santander subsidiary. The team worked on modernizing the bank's infrastructure and made technical decisions for its payroll-loan systems.
+
+• Defined reference architectures and set up a code review process, with manual and automated reviews and minimum test coverage. The teams' deliveries became more reliable, and incidents, once a daily occurrence, became less and less frequent.
+• Helped roll out one of the first on-premises Kubernetes clusters in Belo Horizonte to support microservices and DevOps practices.
+• Redesigned the bank's commission services to communicate asynchronously through Apache Kafka, making them easier to scale and trace.
+• Gave internal training sessions and talks on software engineering, architecture and DevOps.
+
+Technologies and practices: Kubernetes, Apache Kafka, .NET, DevOps and microservices.
+```
+
+**Para desfazer:** colar o estado anterior no mesmo campo.
+
 ## 2026-12-18: Sete anos no setor bancário
 
 - **Motivo:** texto definido pelo titular para dizer o período nos bancos, no lugar de "boa parte desse tempo" (regra em [`perfis.md`](../perfis.md#fonte-de-verdade-e-padrão-de-texto)).
